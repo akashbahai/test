@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T00:08:57Z",
+  "updatedAt": "2026-12-01T00:15:36Z",
   "coverage": "Curated AI × biology, structural bioinformatics, genomics/proteomics and medical-imaging venues, plus advanced training. Major ML/CV/NLP conferences are included only with a specific biomedical research route. Future editions and workshop discovery entries are labelled; not an exhaustive worldwide directory. Explicit user additions on 26 November 2026 also include UAI, AISTATS, COLT, AAAI, KDD, JMLR and TMLR; their relevance remains distinct from their field tiers.",
   "timezone": "Asia/Singapore",
   "updatePolicy": {
@@ -161,7 +161,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "verification": "official",
       "fullName": "Medical Imaging with Deep Learning",
       "notes": "The mandatory abstract-registration gate remains 30 November 2026 at 23:59 AoE. The organizer extended the full-paper deadline from 4 to 11 December 2026 at 23:59 AoE; a paper still requires timely abstract registration. Short-paper dates remain TBA. Doctoral symposium is 13 July; main conference is 14–16 July.",
@@ -392,37 +392,57 @@
         "Biomedical AI"
       ],
       "fit": "High",
-      "relevance": "Broad ML flagship retained for novel biological foundation models, protein/RNA learning, multi-omics methods or rigorous biomedical ML. A routine application alone may be a weak main-track fit.",
-      "location": "South America · city TBA",
-      "start": null,
-      "end": null,
-      "source": "https://icml.cc/Conferences/FutureMeetings",
+      "relevance": "The 2027 main-track call explicitly includes application-driven ML for healthcare and biosciences. Strong fit for novel biological foundation models, protein/RNA learning, multi-omics methods or rigorous biomedical ML; a routine application alone may be a weak main-track fit.",
+      "location": "Rio de Janeiro, Brazil · Riocentro",
+      "start": "2027-07-31",
+      "end": "2027-08-06",
+      "source": "https://icml.cc/Conferences/2027/CallForPapers",
       "deadlines": [
         {
+          "label": "Suggested OpenReview account creation",
+          "date": "2026-12-31",
+          "zone": "AoE",
+          "time": null,
+          "actionable": false
+        },
+        {
           "label": "Abstract registration",
-          "date": null,
-          "zone": null,
-          "time": null
+          "date": "2027-01-14",
+          "zone": "AoE",
+          "time": "23:59",
+          "id": "abstract"
         },
         {
           "label": "Full paper",
-          "date": null,
-          "zone": null,
-          "time": null
+          "date": "2027-01-22",
+          "zone": "AoE",
+          "time": "23:59",
+          "requires": "abstract"
         }
       ],
-      "checkedAt": "2026-10-09",
+      "checkedAt": "2026-12-01",
       "verification": "official",
       "fullName": "International Conference on Machine Learning",
-      "notes": "Official source currently confirms the region only. No extrapolated deadlines are used.",
+      "notes": "Riocentro confirmed. Full programme: 31 July expo, 1 August tutorials, 2–4 August main conference, 5–6 August workshops. Abstract registration is mandatory before the full paper; both close at 23:59 AoE. The suggested OpenReview account-creation date is administrative, not a paper deadline. City coordinates are approximate, sourced from UNGEGN/IBGE. Submission-process updates are promised by 15 December 2026.",
       "sources": [
-        "https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf"
+        "https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf",
+        "https://icml.cc/Conferences/FutureMeetings",
+        "https://icml.cc/Conferences/2027",
+        "https://icml.cc/Conferences/2027/Dates",
+        "https://ungegn.un.org/dashboard/cities/details?id=989"
       ],
       "tier": "T1",
       "tierField": "Machine learning",
       "tierReason": "Editorial assessment: a flagship or central international meeting in the stated field. This does not imply equal selectivity across fields or tracks.",
-      "country": "To be announced",
-      "geo": null
+      "country": "Brazil",
+      "geo": {
+        "lat": -22.903,
+        "lon": -43.208,
+        "label": "Rio de Janeiro",
+        "precision": "city"
+      },
+      "opens": "2027-01-08",
+      "submissionState": "not-open"
     },
     {
       "id": "neurips-2027",
@@ -788,7 +808,7 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "verification": "official",
       "fullName": "Pacific Symposium on Biocomputing",
       "notes": "One poster is accepted per paid participant. The proceedings paper deadline is already past. Travel support requires registration, is reimbursement only, and is separate from the poster submission route.",
@@ -1840,7 +1860,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-12-01",
       "verification": "needs-review",
       "opens": "2026-12-07",
       "notes": "The live course page now gives 7 December 2026 for application opening in both body and sidebar, replacing the previously recorded 14 December date (still present in indexed search text). Course dates remain 12–16 July 2027, moved from 5–9 July; application cutoff remains 14 March 2027 at 23:59 UK time. Provider calendar already labels registration Open while the detailed page says applications will open on 7 December; this status conflict is unresolved.",
@@ -2348,7 +2368,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-10-11",
+      "checkedAt": "2026-12-01",
       "verification": "official",
       "sources": [
         "https://www.mlcb.org/submit"
@@ -2358,7 +2378,7 @@
         "detail": "MLCB ran as a NeurIPS workshop from 2004–2017 and became an independent conference in 2019.",
         "source": "https://www.mlcb.org/home"
       },
-      "notes": "2026 submissions closed. Full papers have an optional archival PMLR route; two-page poster abstracts are non-archival. Watch the next edition after this meeting.",
+      "notes": "2026 submissions closed. Full papers have an optional archival PMLR route; two-page poster abstracts are non-archival. Watch the next edition after this meeting. The organizer home and submission pages still describe the 2026 edition; no 2027 dates or call were found there on 1 December.",
       "tier": "T2",
       "tierField": "Biomedical AI",
       "tierReason": "Editorial assessment: a leading specialist or well-established focused venue with strong scientific fit; not a universal conference ranking.",
@@ -2621,7 +2641,7 @@
           "requires": "abstract"
         }
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "verification": "official",
       "fullName": "Information Processing in Medical Imaging",
       "notes": "Current official important-dates block separates abstract registration (7 December, end of day AoE) from full paper (14 December). Older announcements describing 7 December as the full-paper deadline are superseded; full-paper cutoff time is not independently specified.",
@@ -3439,13 +3459,13 @@
           "requires": "abstract"
         }
       ],
-      "checkedAt": "2026-11-12",
-      "verification": "official",
+      "checkedAt": "2026-12-01",
+      "verification": "needs-review",
       "sources": [
         "https://aime27.aimedicine.info/"
       ],
       "opens": "2026-11-02",
-      "notes": "Main research conference is 6–7 July; full program runs 5–8 July. The explicit important-dates list gives 31 January abstract / 7 February paper; some duplicated decorative date blocks on the page are misordered.",
+      "notes": "Main research conference is 6–7 July; full programme runs 5–8 July. The two explicit top important-dates lists give 31 January abstract / 7 February paper, with AoE cutoffs; these verified dates are retained. A duplicated decorative block conflicts, pairing 7 February with abstracts and 19 April with papers. This source-layout conflict remains unresolved.",
       "tier": "T2",
       "tierField": "Biomedical AI",
       "tierReason": "Editorial assessment: a leading specialist or well-established focused venue with strong scientific fit; not a universal conference ranking.",
@@ -4603,7 +4623,7 @@
       "fullName": "International Symposium on Artificial Intelligence in Radiotherapy",
       "opens": "2026-09-01",
       "notes": "The organizer specifies a one-page, anonymised abstract and double-blind review. The live submission page now gives the cutoff as 1 December 2026 at 12:00 Amsterdam time. Organizer history identifies AIinRT 2027 as formerly DLinRT 2027.",
-      "checkError": "2026-11-30: Official website returned no readable body. Prior verified facts and checkedAt preserved."
+      "checkError": "2026-12-01: Official website returned no readable body. Prior verified facts and checkedAt preserved."
     },
     {
       "id": "embl-gene-regulation-2027",
@@ -4717,9 +4737,9 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "verification": "needs-review",
-      "notes": "EMBO Practical Course limited to 20 selected participants. The official event card, accommodation dates and programme after day 1 support 5–12 April 2027, but the day-1 programme line mistakenly says 5 April 2026. The record uses the organizer's event-card dates and flags the conflict. The current on-site participant FAQ explicitly specifies 23:59 Europe/Berlin for motivation letters; that exact cutoff is retained.",
+      "notes": "EMBO Practical Course limited to 20 selected participants. The official event card, accommodation dates and programme after day 1 support 5–12 April 2027, but the day-1 programme line mistakenly says 5 April 2026. The record uses the organizer's event-card dates and flags the conflict. The current on-site participant FAQ explicitly specifies 23:59 Europe/Berlin for motivation letters; that exact cutoff is retained. On 1 December the event card explicitly says applications are closed; the previously verified 30 November deadline is preserved.",
       "tier": "Training",
       "tierField": "Advanced research training",
       "tierReason": "Training opportunity; conference prestige tiers do not apply.",
@@ -4732,7 +4752,8 @@
       },
       "sources": [
         "https://www.embl.org/about/info/course-and-conference-office/information-for-participants/frequently-asked-questions/"
-      ]
+      ],
+      "submissionState": "closed"
     },
     {
       "id": "scifm-2027",
@@ -5825,33 +5846,33 @@
         {
           "label": "Short-talk abstract",
           "date": "2026-12-03",
-          "zone": "America/Denver",
+          "zone": "Etc/GMT+7",
           "time": "23:59"
         },
         {
           "label": "Poster abstract",
           "date": "2027-03-08",
-          "zone": "America/Denver",
+          "zone": "Etc/GMT+7",
           "time": "23:59"
         },
         {
           "label": "Scholarship application",
           "date": "2026-12-03",
-          "zone": "America/Denver",
+          "zone": "Etc/GMT+7",
           "time": "23:59",
           "actionable": false
         },
         {
           "label": "Early registration",
           "date": "2027-01-28",
-          "zone": "America/Denver",
+          "zone": "Etc/GMT+7",
           "time": "23:59",
           "actionable": false
         }
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "verification": "official",
-      "notes": "Developed with the Open Rosetta Project / Open Molecular Software Foundation. The program explicitly covers computational protein design, deep learning, hybrid AI–physics modelling and an AI model-fine-tuning tutorial. In-person, livestream and on-demand formats are listed. The organizer's detailed deadline page states that every listed cutoff ends at 23:59 US Mountain time; America/Denver is used for the meeting's December, January and March deadlines.",
+      "notes": "Developed with the Open Rosetta Project / Open Molecular Software Foundation. The programme covers computational protein design, deep learning, hybrid AI–physics modelling and AI model fine-tuning. In-person, livestream and on-demand formats are listed. The detailed deadline page explicitly specifies 23:59 US Mountain Standard Time, stored as fixed UTC−07:00 (Etc/GMT+7), not an inferred daylight-saving rule.",
       "sources": [
         "https://www.keystonesymposia.org/conferences/conference-listing/meeting/deadlines/C52027"
       ]
@@ -5969,7 +5990,8 @@
       "end": "2027-06-09",
       "source": "https://coursesandconferences.wellcomeconnectingscience.org/event/ai-x-bio-20270607/",
       "sources": [
-        "https://coursesandconferences.wellcomeconnectingscience.org/our-events/conferences/"
+        "https://coursesandconferences.wellcomeconnectingscience.org/our-events/conferences/",
+        "https://eventswcs.eventsair.com/ai-x-bio-2027/registration/Site/Register"
       ],
       "deadlines": [
         {
@@ -6000,10 +6022,10 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-12-01",
       "verification": "needs-review",
       "submissionState": "not-open",
-      "notes": "The third annual AIxBIO conference is hosted at the Wellcome Genome Campus with virtual participation. Registration is required before the abstract-portal link is issued; oral presenters must attend on site, while posters may be presented in person or virtually. The deadline summary and provider calendar give 31 May for virtual registration, although one registration paragraph contains the impossible typo '31 June'; 31 May is retained and the conflict is flagged. No cutoff times or timezones are published. The current event page publishes a Register link; the linked form could not be fully interpreted, so opening-state verification remains partial."
+      "notes": "Third annual AIxBIO meeting at the Wellcome Genome Campus, with virtual participation. Conference registration is required before receiving the abstract link; oral presenters must attend on site and posters can be virtual. The earlier '31 June' typo is corrected: both body and deadline summary now say 31 May 2027 for virtual registration. No cutoff times/timezones are published. The linked registration form exposes FULL labels across categories in extracted text; actual opening/availability could not be established, so the prior not-open state is retained pending verification. The organizer also announces a separate AI for Bioscience Hackathon on 9–11 June."
     },
     {
       "id": "aigb-2027",
@@ -6148,7 +6170,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "verification": "needs-review",
       "notes": "The current organizer landing page and its linked EasyChair CFP agree on the conference dates and author deadlines; the linked CFP supplies Philadelphia as the venue. A stale alternate /home/ endpoint still shows TBD placeholders, so the record is flagged for recheck. The listed conference workshops are invitation-only and are not treated as open author routes."
     },
@@ -6189,7 +6211,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-11-27",
+      "checkedAt": "2026-12-01",
       "verification": "needs-review",
       "notes": "Residential, selection-based CSHL course with strong laboratory and data-analysis components. The application requires a personal statement and recommendation letter; an optional financial-aid request is submitted with the application. The organizer does not publish a cutoff time or timezone. The page also displays a generic past-event banner despite its future 2027 dates; explicit dates retained, registration availability needs confirmation."
     },
@@ -6718,7 +6740,7 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "verification": "official",
       "notes": "Amorepacific Headquarters; in-person, livestream and on-demand formats. Dedicated deadline page explicitly says US Mountain Standard Time: stored as fixed UTC−07:00 (Etc/GMT+7), including the March poster date, without assuming daylight saving. Abstract submission does not guarantee registration. Calendar-export helper was inaccessible; published deadline text was readable."
     },
@@ -6754,6 +6776,46 @@
       "verification": "official",
       "submissionState": "not-open",
       "notes": "Applications will open soon; no dated application cutoff published. Eligibility: participants based in Asia engaged in or starting AMR research/practice. A sponsor recommendation is required. Training includes Nanopore sequencing and intensive computational analysis. Organizer specifies Philippine Genome Center and country, not the host city; no map pin inferred. Free attendance and merit-based bursaries are advertised."
+    },
+    {
+      "id": "sanger-ai-bioscience-hackathon-2027",
+      "name": "Wellcome Sanger · AI for Bioscience Hackathon 2027",
+      "type": "Workshop",
+      "topics": [
+        "AI & ML",
+        "Genomics",
+        "Protein & RNA",
+        "Imaging",
+        "Drug discovery"
+      ],
+      "fit": "High",
+      "relevance": "Collaborative hands-on event applying AI to genomics, drug discovery, protein dynamics and biomedical imaging.",
+      "location": "Hinxton, UK · Wellcome Genome Campus",
+      "country": "United Kingdom",
+      "geo": {
+        "lat": 52.08,
+        "lon": 0.19,
+        "label": "Hinxton",
+        "precision": "city"
+      },
+      "tier": "Workshop",
+      "tierField": "AI × biology hands-on collaboration",
+      "tierReason": "Hackathon / practical workshop; unranked and does not inherit its associated conference's tier.",
+      "start": "2027-06-09",
+      "end": "2027-06-11",
+      "source": "https://coursesandconferences.wellcomeconnectingscience.org/event/ai-x-bio-20270607/",
+      "deadlines": [
+        {
+          "label": "Hackathon application",
+          "date": null,
+          "zone": null,
+          "time": null
+        }
+      ],
+      "checkedAt": "2026-12-01",
+      "verification": "official",
+      "submissionState": "not-open",
+      "notes": "Separate 2.5-day hackathon following AI x BIO. Free for conference participants. Only an expression-of-interest route is announced; applications will open later. No application deadline or abstract requirement is published."
     }
   ],
   "tierPolicy": {
@@ -6768,58 +6830,54 @@
   },
   "researchNotes": "Official organizer sources were rechecked for imminent AI × biology, medical-imaging, genomics, proteomics, RNA/structural-biology and advanced-training deadlines. MIDL extended its full-paper deadline from 4 to 11 December 2026 while retaining the mandatory 30 November abstract-registration gate. The Wellcome Sanger Fungal Pathogen Genomics virtual course was added with its confirmed 7–11 June 2027 dates and 5 April application deadline. EMBL-EBI corrected From Sequences to Structures from 10 to 9 June 2027; its registration-status conflict is documented without guessing. Other near-term deadlines remained unchanged. MICCAI, RECOMB-CCB and MLBio checks failed again, so prior facts and checkedAt values were preserved. Indexed X/public-web discovery produced no additional independently verifiable event facts, and archived broad-AI entries were not reintroduced.\n\nUser-requested scope expansion (26 November 2026): retain ICML, NeurIPS, ICLR, UAI, AISTATS, COLT, JMLR, TMLR, ACL, EMNLP, CVPR, AAAI and KDD. This supersedes the earlier archive exclusion for these names only. Five conference entries were restored and two journal entries added; the six already-tracked series were not duplicated or reverified. Journal records use type Journal, null event dates/geo, no dated deadlines, and explanatory notes. The existing UI does not yet have a Journal type filter or rolling-submission status; generic awaiting-date text does not imply that a journal deadline is pending.\n\n27 November review: BICOB 2027 added (30 November full-paper deadline, cutoff unverified). Sanger Fungal Pathogen Genomics timezone corrected to the explicitly published GMT. Near-term MIDL, PSB, IPMI, ICCABS, EMBL and Keystone dates were reconfirmed. MICCAI failed and AIinRT was only partially accessible; prior verified facts preserved. This was a partial catalog review; recent explicit user scope overrides and journal entries were retained.\n\n28 November review: added the missing GLBIO proceedings-paper route (7 January 2027, 23:59 AoE); corrected ISBI workshop timezone to USA Eastern Time per the current host page; updated EMBL-EBI From sequences to structures to 10 June after both organizer pages agreed; verified the EMBL transcriptome/proteome course cutoff from its on-site FAQ. No new events added. MICCAI and RECOMB-CCB checks failed. Scope overrides, tiers, lineage and unrelated records preserved.\n\n29 November review: added Keystone RNA Regulation: Mechanisms to Medicine (Seoul, 4–7 April 2027; short-talk cutoff 8 December 2026) and Sanger AMR Genomics and Bioinformatics–Asia (21–27 August 2027; application date and host city not announced). OHBM abstract cutoff now verified at 23:59 EST, its Registered Reports snapshot route added, and stale not-open status cleared. EMBL-EBI proteomics application opening updated from 14 to 7 December based on the live page; calendar status conflict retained. Protein Society opening-by-February notice and explicit AI session documented. Near-term deadlines reconfirmed; AIinRT inaccessible and previous facts/checkedAt retained. Partial catalog review; no tiers, lineage, scope overrides or existing coordinates changed.\n\n30 November review: BICOB full-paper deadline extended to 31 December 2026 from 30 November. MLHC announces submission opening 16 April 2027 (not a closing deadline); ASMS cutoff verified as 5 February 2027 at 23:59 PST. CHIL dates no longer labelled tentative; specific venue remains TBA. Sanger fungal course explicitly remains not open. Seventeen existing records reviewed; AIinRT unreadable, previous facts and checkedAt retained. No new events added; indexed X discovery supplied no usable sources. Existing tiers, lineage, scope overrides and map coordinates preserved.",
   "lastRun": {
-    "reviewedAt": "2026-11-30T00:08:57Z",
+    "reviewedAt": "2026-12-01T00:15:36Z",
     "partial": true,
-    "summary": "BICOB deadline extension, MLHC opening date and ASMS cutoff verified; rotating partial review.",
-    "reviewedExistingCount": 17,
+    "summary": "ICML 2027 Rio venue/dates and submission gates confirmed; Sanger AI for Bioscience Hackathon added; rotating partial official-source review.",
+    "reviewedExistingCount": 13,
     "reviewedIds": [
       "midl-2027",
-      "bicob-2027",
       "psb-2027",
-      "chil-next",
-      "mlhc-2027",
-      "hupo-2027",
+      "icml-2027",
+      "aime-2027",
+      "mlcb-2026",
       "embl-microbial-metagenomics-2027",
-      "eshg-2027",
-      "asms-2027",
-      "ebi-sequences-structures-2027",
-      "sanger-fungal-genomics-2027",
-      "cshl-course-c-data",
-      "iccabs-2027",
+      "ebi-proteomics-2027",
+      "cshl-course-proteomics-2027",
+      "sanger-aixbio-2027",
       "ipmi-2027",
+      "iccabs-2027",
       "keystone-computational-biomolecules-2027",
-      "keystone-rna-regulation-2027",
-      "embl-rbp-2027"
+      "keystone-rna-regulation-2027"
     ],
     "changedIds": [
       "midl-2027",
-      "bicob-2027",
       "psb-2027",
-      "chil-next",
-      "mlhc-2027",
-      "hupo-2027",
+      "icml-2027",
+      "aime-2027",
+      "mlcb-2026",
       "embl-microbial-metagenomics-2027",
-      "eshg-2027",
-      "asms-2027",
-      "ebi-sequences-structures-2027",
-      "sanger-fungal-genomics-2027",
-      "cshl-course-c-data",
-      "iccabs-2027",
+      "ebi-proteomics-2027",
+      "cshl-course-proteomics-2027",
+      "sanger-aixbio-2027",
       "ipmi-2027",
+      "iccabs-2027",
       "keystone-computational-biomolecules-2027",
       "keystone-rna-regulation-2027",
-      "embl-rbp-2027",
-      "aiinrt-2027"
+      "aiinrt-2027",
+      "sanger-ai-bioscience-hackathon-2027"
     ],
     "materiallyChangedIds": [
-      "bicob-2027",
-      "mlhc-2027",
-      "asms-2027",
-      "chil-next",
-      "sanger-fungal-genomics-2027"
+      "icml-2027",
+      "embl-microbial-metagenomics-2027",
+      "aime-2027",
+      "sanger-aixbio-2027",
+      "keystone-computational-biomolecules-2027",
+      "sanger-ai-bioscience-hackathon-2027"
     ],
-    "addedCount": 0,
-    "addedIds": [],
+    "addedCount": 1,
+    "addedIds": [
+      "sanger-ai-bioscience-hackathon-2027"
+    ],
     "failedRecordCount": 1,
     "failedIds": [
       "aiinrt-2027"
@@ -6832,13 +6890,15 @@
       }
     ],
     "partialIds": [
-      "ebi-sequences-structures-2027",
-      "cshl-course-c-data",
+      "aime-2027",
+      "ebi-proteomics-2027",
+      "cshl-course-proteomics-2027",
+      "sanger-aixbio-2027",
       "embl-microbial-metagenomics-2027",
       "iccabs-2027"
     ],
-    "notReviewedCount": 133,
-    "discoveryNotes": "Searched official CSHL omics training, EMBL/EBI course listings and Sanger training sources. No sufficiently assessed new event added. Indexed X discovery returned no usable sources. Existing EBI registration-status, CSHL stale-banner, EMBL programme-year and ICCABS venue-source uncertainties retained. Major ML/CV/NLP scope and explicit user overrides preserved.",
+    "notReviewedCount": 137,
+    "discoveryNotes": "Checked official CSHL proteomics training, EMBL metagenomics, EMBL-EBI training and Wellcome Sanger provider listings. Added the organizer-announced Sanger AI for Bioscience Hackathon with unknown deadline and an unranked Workshop tier. ICML CFP explicitly supports healthcare/biosciences. MLCB sources still describe 2026; no 2027 edition found there. Indexed X discovery returned no usable results; no direct X review claimed. Registration/status and date-layout conflicts remain flagged; this is not a full-catalog refresh. Explicit user venue overrides, prior editorial tiers and documented lineages preserved.",
     "highRelevanceWithin14Days": [
       {
         "eventId": "midl-2027",
@@ -6893,18 +6953,10 @@
         "verifiedThisRun": false
       },
       {
-        "eventId": "embl-microbial-metagenomics-2027",
-        "label": "Course application / motivation letter",
-        "date": "2026-11-30",
-        "zone": "Europe/Berlin",
-        "time": "23:59",
-        "verifiedThisRun": true
-      },
-      {
         "eventId": "keystone-computational-biomolecules-2027",
         "label": "Short-talk abstract",
         "date": "2026-12-03",
-        "zone": "America/Denver",
+        "zone": "Etc/GMT+7",
         "time": "23:59",
         "verifiedThisRun": true
       },
