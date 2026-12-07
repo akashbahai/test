@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:53:00Z",
+  "updatedAt": "2026-12-07T00:23:11Z",
   "coverage": "Curated AI × biology, structural bioinformatics, genomics/proteomics and medical-imaging venues, plus advanced training. Major ML/CV/NLP conferences are included only with a specific biomedical research route. Future editions and workshop discovery entries are labelled; not an exhaustive worldwide directory. Explicit user additions on 26 November 2026 also include UAI, AISTATS, COLT, AAAI, KDD, JMLR and TMLR; their relevance remains distinct from their field tiers.",
   "timezone": "Asia/Singapore",
   "updatePolicy": {
@@ -161,7 +161,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verification": "official",
       "fullName": "Medical Imaging with Deep Learning",
       "notes": "The mandatory abstract-registration gate closed on 30 November 2026 at 23:59 AoE (1 December at 19:59 Singapore time). The extended full-paper deadline remains 11 December 2026 at 23:59 AoE, only for abstracts registered on time. Short-paper dates remain TBA, so the event is not globally closed. Doctoral symposium is 13 July; main conference is 14–16 July.",
@@ -1427,7 +1427,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-07",
       "verification": "needs-review",
       "sources": [
         "https://meetings.cshl.edu/courses"
@@ -1891,7 +1891,7 @@
         "https://www.ebi.ac.uk/about/events/",
         "https://www.ebi.ac.uk/training/help-and-support"
       ],
-      "checkError": "2026-12-06: Course page successfully checked; linked financial-support page returned no readable body. Specific funding terms unverified; prior facts and checkedAt retained for this partial check."
+      "checkError": "2026-12-07: Course page still displays Register interest with a 7 December opening date; no live course-application link was exposed. Fee remains £975 academic in both places, four nights included, support letter and 14 March 23:59 UK deadline unchanged. Linked general support page returned no readable body; no course-specific travel cap confirmed. Prior verified facts and checkedAt preserved."
     },
     {
       "id": "embl-spatial-2027",
@@ -2672,7 +2672,7 @@
           "requires": "abstract"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verification": "official",
       "fullName": "Information Processing in Medical Imaging",
       "notes": "Current official important-dates block separates abstract registration (7 December, end of day AoE) from full paper (14 December). Older announcements describing 7 December as the full-paper deadline are superseded; full-paper cutoff time is not independently specified. The organizer's 1 December author-policy update permits minor AI proofreading/copyediting, requires disclosure for moderate restructuring, and prohibits AI-generated passages; authors should review the full policy before submission.",
@@ -2883,41 +2883,51 @@
       ],
       "fit": "High",
       "relevance": "High-value local opportunity for AI and generative models in biology, multi-omics, protein/RNA structure and design, genomics, precision medicine and drug discovery.",
-      "location": "Singapore",
+      "location": "Suntec Singapore, Singapore",
       "start": "2027-09-28",
       "end": "2027-10-01",
-      "source": "https://apbjc.iscb.org/",
+      "source": "https://apbjc.asia/important_dates",
       "deadlines": [
         {
           "label": "Proceedings paper",
-          "date": "2027-05-03",
+          "date": "2027-04-22",
           "zone": "AoE",
           "time": "23:59"
         },
         {
           "label": "Talk / poster abstract",
-          "date": "2027-06-14",
+          "date": "2027-06-04",
           "zone": "AoE",
           "time": "23:59"
         },
         {
-          "label": "Late poster abstract",
+          "label": "Late abstract",
           "date": "2027-08-09",
           "zone": "AoE",
           "time": "23:59"
+        },
+        {
+          "label": "Congress fellowship application · eligibility/intake unverified",
+          "date": "2027-07-29",
+          "zone": "AoE",
+          "time": "23:59",
+          "actionable": false
         }
       ],
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-07",
       "verification": "official",
       "sources": [
         "https://www.iscb.org/component/content/article/home-uk-2027",
         "https://ezgi-iscb.github.io/apbjc2027/",
         "https://ezgi-iscb.github.io/apbjc2027/important_dates",
         "https://ezgi-iscb.github.io/apbjc2027/call_for_papers",
-        "https://ezgi-iscb.github.io/apbjc2027/call_for_abstracts"
+        "https://ezgi-iscb.github.io/apbjc2027/call_for_abstracts",
+        "https://apbjc.asia/",
+        "https://apbjc.asia/call_for_abstracts",
+        "https://apbjc.asia/venue"
       ],
-      "fullName": "Asia & Pacific Bioinformatics Joint Conference",
-      "notes": "Proceedings papers, talk/poster abstracts and late posters are separate submission routes. Accepted full papers are considered for a Bioinformatics Advances special issue after a separate journal review; this is not automatic publication. The published conference span is 28 September–1 October, and the Asian Student Council Symposium is on 28 September.",
+      "fullName": "Asia & Pacific Bioinformatics Joint Congress",
+      "notes": "Proceedings papers and short-talk/poster abstracts are separate routes. Canonical organizer dates replace the earlier 3 May proceedings and 14 June abstract dates: proceedings 22 April, regular abstracts 4 June, late abstracts 9 August 2027; each at 23:59 AoE (next day 19:59 Singapore). Congress: 28 September–1 October at Suntec Singapore; student symposium 28 September. The abstract route accepts unpublished work or research published within the 18 months before the congress. Poster-only requires a 275-word text abstract with no upload; talk-only or talk/poster requests additionally require a PDF up to two pages. Fellowship applications are listed due 29 July 23:59 AoE, with notification 9 August; eligibility and open intake are not confirmed. Accepted proceedings papers were described as subject to a separate Bioinformatics Advances review, not automatic journal publication.",
       "tier": "T3",
       "tierField": "Bioinformatics & molecular biology",
       "tierReason": "Editorial assessment: an established regional or emerging focused venue; useful fit and community access, with a different scale or track record from field flagships.",
@@ -3991,9 +4001,9 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-11-26",
+      "checkedAt": "2026-12-07",
       "verification": "needs-review",
-      "notes": "Sponsor recommendation required with the application. Guided data exercises focus on genomic epidemiology; the organizer explicitly says this is not advanced computational/bioinformatics training. The year-specific page and current provider calendar agree on 23 November 2026; an older indexed provider result had displayed 16 November, so the record remains needs-review. The provider-wide FAQ states that deadlines close at 23:59 UK time and that late course applications are not accepted, so the application and linked bursary route are marked closed.",
+      "notes": "Sponsor recommendation required with the application. Guided data exercises focus on genomic epidemiology; the organizer explicitly says this is not advanced computational/bioinformatics training. The year-specific page and current provider calendar agree on 23 November 2026; an older indexed provider result had displayed 16 November, so the record remains needs-review. The provider-wide FAQ states that deadlines close at 23:59 UK time and that late course applications are not accepted, so the application and linked bursary route are marked closed. The current year-specific page explicitly labels both application and bursary deadlines Closed.",
       "sources": [
         "https://coursesandconferences.wellcomeconnectingscience.org/our-events/courses/",
         "https://coursesandconferences.wellcomeconnectingscience.org/our-events/faq/"
@@ -6144,7 +6154,7 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-12-07",
       "verification": "official",
       "notes": "Poster presentation is the standard route, with a limited number selected for 15-minute oral presentations. The organizer publishes no cutoff time or timezone. Remote participation is available."
     },
@@ -6202,7 +6212,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "verification": "needs-review",
       "notes": "The organizer landing page explicitly extends title/abstract registration from 4 to 11 December 2026; full papers remain due 11 December, with the abstract-registration gate retained. All author deadlines are 23:59 any time zone (AoE). The linked EasyChair CFP still lists 4 December for abstracts, so this source discrepancy remains flagged. The CFP confirms Philadelphia and agrees on conference dates; poster/highlight submissions remain 4 January 2027. Conference workshops are invitation-only, not open author routes."
     },
@@ -6973,43 +6983,34 @@
   },
   "researchNotes": "Official organizer sources were rechecked for imminent AI × biology, medical-imaging, genomics, proteomics, RNA/structural-biology and advanced-training deadlines. MIDL extended its full-paper deadline from 4 to 11 December 2026 while retaining the mandatory 30 November abstract-registration gate. The Wellcome Sanger Fungal Pathogen Genomics virtual course was added with its confirmed 7–11 June 2027 dates and 5 April application deadline. EMBL-EBI corrected From Sequences to Structures from 10 to 9 June 2027; its registration-status conflict is documented without guessing. Other near-term deadlines remained unchanged. MICCAI, RECOMB-CCB and MLBio checks failed again, so prior facts and checkedAt values were preserved. Indexed X/public-web discovery produced no additional independently verifiable event facts, and archived broad-AI entries were not reintroduced.\n\nUser-requested scope expansion (26 November 2026): retain ICML, NeurIPS, ICLR, UAI, AISTATS, COLT, JMLR, TMLR, ACL, EMNLP, CVPR, AAAI and KDD. This supersedes the earlier archive exclusion for these names only. Five conference entries were restored and two journal entries added; the six already-tracked series were not duplicated or reverified. Journal records use type Journal, null event dates/geo, no dated deadlines, and explanatory notes. The existing UI does not yet have a Journal type filter or rolling-submission status; generic awaiting-date text does not imply that a journal deadline is pending.\n\n27 November review: BICOB 2027 added (30 November full-paper deadline, cutoff unverified). Sanger Fungal Pathogen Genomics timezone corrected to the explicitly published GMT. Near-term MIDL, PSB, IPMI, ICCABS, EMBL and Keystone dates were reconfirmed. MICCAI failed and AIinRT was only partially accessible; prior verified facts preserved. This was a partial catalog review; recent explicit user scope overrides and journal entries were retained.\n\n28 November review: added the missing GLBIO proceedings-paper route (7 January 2027, 23:59 AoE); corrected ISBI workshop timezone to USA Eastern Time per the current host page; updated EMBL-EBI From sequences to structures to 10 June after both organizer pages agreed; verified the EMBL transcriptome/proteome course cutoff from its on-site FAQ. No new events added. MICCAI and RECOMB-CCB checks failed. Scope overrides, tiers, lineage and unrelated records preserved.\n\n29 November review: added Keystone RNA Regulation: Mechanisms to Medicine (Seoul, 4–7 April 2027; short-talk cutoff 8 December 2026) and Sanger AMR Genomics and Bioinformatics–Asia (21–27 August 2027; application date and host city not announced). OHBM abstract cutoff now verified at 23:59 EST, its Registered Reports snapshot route added, and stale not-open status cleared. EMBL-EBI proteomics application opening updated from 14 to 7 December based on the live page; calendar status conflict retained. Protein Society opening-by-February notice and explicit AI session documented. Near-term deadlines reconfirmed; AIinRT inaccessible and previous facts/checkedAt retained. Partial catalog review; no tiers, lineage, scope overrides or existing coordinates changed.\n\n30 November review: BICOB full-paper deadline extended to 31 December 2026 from 30 November. MLHC announces submission opening 16 April 2027 (not a closing deadline); ASMS cutoff verified as 5 February 2027 at 23:59 PST. CHIL dates no longer labelled tentative; specific venue remains TBA. Sanger fungal course explicitly remains not open. Seventeen existing records reviewed; AIinRT unreadable, previous facts and checkedAt retained. No new events added; indexed X discovery supplied no usable sources. Existing tiers, lineage, scope overrides and map coordinates preserved.",
   "lastRun": {
-    "reviewedAt": "2026-12-06T00:53:00Z",
+    "reviewedAt": "2026-12-07T00:23:11Z",
     "partial": true,
-    "summary": "Added FAOBMB 2027 with a distinct YSP fellowship/abstract route; recorded AOHUPO late-poster deadline and ICCABS abstract extension. Rotating partial review; EBI detailed funding and FAOBMB general-abstract image remain unreadable.",
-    "reviewedExistingCount": 9,
+    "summary": "Corrected APBJC proceedings and abstract deadlines from canonical organizer pages, added its separate fellowship cutoff and submission requirements. Rotating review of imminent calls and training; EMBL-EBI detailed support remains unreadable and applications are not confirmed open.",
+    "reviewedExistingCount": 7,
     "reviewedIds": [
-      "aohupo-aps-2027",
-      "iccabs-2027",
+      "apbjc-2027",
       "ipmi-2027",
       "midl-2027",
-      "cshl-course-crystallography-2027",
-      "sanger-fungal-genomics-2027",
-      "embl-rbp-2027",
-      "keystone-computational-biomolecules-2027",
-      "keystone-rna-regulation-2027"
+      "iccabs-2027",
+      "computing-life-2027",
+      "cshl-course-c-data",
+      "sanger-cancer-epidemiology-2027"
     ],
     "changedIds": [
-      "aohupo-aps-2027",
-      "iccabs-2027",
+      "apbjc-2027",
       "ipmi-2027",
       "midl-2027",
-      "cshl-course-crystallography-2027",
-      "sanger-fungal-genomics-2027",
-      "embl-rbp-2027",
-      "keystone-computational-biomolecules-2027",
-      "keystone-rna-regulation-2027",
-      "ebi-proteomics-2027",
-      "faobmb-2027"
+      "iccabs-2027",
+      "computing-life-2027",
+      "cshl-course-c-data",
+      "sanger-cancer-epidemiology-2027",
+      "ebi-proteomics-2027"
     ],
     "materiallyChangedIds": [
-      "aohupo-aps-2027",
-      "iccabs-2027",
-      "faobmb-2027"
+      "apbjc-2027"
     ],
-    "addedCount": 1,
-    "addedIds": [
-      "faobmb-2027"
-    ],
+    "addedCount": 0,
+    "addedIds": [],
     "failedRecordCount": 1,
     "failedIds": [
       "ebi-proteomics-2027"
@@ -7018,22 +7019,16 @@
       {
         "id": "ebi-proteomics-2027",
         "url": "https://www.ebi.ac.uk/training/help-and-support",
-        "reason": "No readable body; detailed funding terms not reverified; previous facts and checkedAt preserved."
-      },
-      {
-        "id": "faobmb-2027",
-        "url": "https://faobmb2027.com/abstract-submission",
-        "reason": "General-deadline image retrieval failed; text confirmed topical tracks; YSP facts verified separately."
+        "reason": "No readable body; application link not yet exposed on course page; previous checkedAt retained."
       }
     ],
     "partialIds": [
       "ebi-proteomics-2027",
-      "faobmb-2027",
       "iccabs-2027",
-      "cshl-course-crystallography-2027"
+      "cshl-course-c-data"
     ],
-    "notReviewedCount": 143,
-    "discoveryNotes": "Partial rotating check of CSHL crystallography, EMBL RBP, EMBL-EBI proteomics, Wellcome Sanger fungal genomics, AOHUPO, FAOBMB and imminent biomedical deadlines. Public indexed X discovery yielded no usable new calls. FAOBMB meets scope through explicit computational-biology and AI-in-biochemistry tracks. ISMB/ECCB details already captured on 5 December were preserved and are not new changes. No excluded broad AI entries restored; existing user scope overrides preserved.",
+    "notReviewedCount": 146,
+    "discoveryNotes": "Checked EMBL events and indexed public web/X discovery. No usable new X call; teacher-focused Protein Folding & AI training is outside advanced research-training scope. Existing FAOBMB, AOHUPO and ISMB/ECCB follow-ups already captured and preserved, not new changes. No broad AI-only events restored. Other entries remain for rotating review.",
     "highRelevanceWithin14Days": [
       {
         "eventId": "midl-2027",
@@ -7068,7 +7063,7 @@
         "date": "2026-12-16",
         "zone": "Etc/GMT+7",
         "time": "23:59",
-        "verifiedThisRun": true
+        "verifiedThisRun": false
       },
       {
         "eventId": "computing-life-2027",
@@ -7076,7 +7071,7 @@
         "date": "2026-12-20",
         "zone": null,
         "time": null,
-        "verifiedThisRun": false
+        "verifiedThisRun": true
       },
       {
         "eventId": "iccabs-2027",
@@ -7102,7 +7097,7 @@
         "date": "2026-12-08",
         "time": "23:59",
         "zone": "Etc/GMT+7",
-        "verifiedThisRun": true
+        "verifiedThisRun": false
       }
     ]
   },
