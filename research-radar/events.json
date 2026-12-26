@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T00:28:10Z",
+  "updatedAt": "2026-12-26T00:25:25Z",
   "coverage": "Curated AI × biology, structural bioinformatics, genomics/proteomics and medical-imaging venues, plus advanced training. Major ML/CV/NLP conferences are included only with a specific biomedical research route. Future editions and workshop discovery entries are labelled; not an exhaustive worldwide directory. Explicit user additions on 26 November 2026 also include UAI, AISTATS, COLT, AAAI, KDD, JMLR and TMLR; their relevance remains distinct from their field tiers.",
   "timezone": "Asia/Singapore",
   "updatePolicy": {
@@ -1703,7 +1703,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-26",
       "verification": "official",
       "format": "Online",
       "tier": "Training",
@@ -1841,7 +1841,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-12-04",
+      "checkedAt": "2026-12-26",
       "verification": "official",
       "notes": "Applications are now open, with a published 7 March 2027 application deadline. The event page does not independently specify a cutoff time, so time and timezone remain unknown. Introductory practical training includes a two-day mathematical/programming bootcamp, AI-assisted programming, tissue modelling and physics-informed AI; approximately 60% is practical.",
       "tier": "Training",
@@ -1933,7 +1933,7 @@
         "https://www.ebi.ac.uk/about/events/",
         "https://www.ebi.ac.uk/training/help-and-support"
       ],
-      "checkError": "2026-12-23: Course page reconfirms the recorded 29 March decision date, 14 March application cutoff, support-letter requirement and four nights. General assistance page has no readable body; course-specific terms and caps remain unverified. Prior facts and checkedAt retained."
+      "checkError": "2026-12-26: Course page reconfirms 29 March decision date, 14 March 23:59 UK application deadline, one support letter, £975 academic fee and four nights. Linked support page has no readable body; course-specific assistance terms and caps remain unverified. Prior facts and checkedAt retained."
     },
     {
       "id": "embl-spatial-2027",
@@ -3280,7 +3280,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-26",
       "verification": "official",
       "opens": "2026-11-02",
       "notes": "Applications opened 2 November 2026 and close 31 January 2027 at 23:59 UK time. Places are selection-based rather than first-come; selected participants will be asked to prepare a poster. Application decisions are due by 12 February 2027; this is separate from the application deadline. The page currently displays Apply now.",
@@ -6164,7 +6164,7 @@
       "verification": "needs-review",
       "submissionState": "not-open",
       "notes": "Third annual AIxBIO meeting at the Wellcome Genome Campus, with virtual participation. Conference registration is required before receiving the abstract link; oral presenters must attend on site and posters can be virtual. The earlier '31 June' typo is corrected: both body and deadline summary now say 31 May 2027 for virtual registration. No cutoff times/timezones are published. The linked registration form exposes FULL labels across categories in extracted text; actual opening/availability could not be established, so the prior not-open state is retained pending verification. The organizer also announces a separate AI for Bioscience Hackathon on 9–11 June.",
-      "checkError": "2026-12-22: Conference page reconfirms dates and deadlines, but the linked registration form is inaccessible. Registration availability remains unverified; previous facts, submissionState and checkedAt retained."
+      "checkError": "2026-12-26: Conference dates and deadlines reconfirmed. Linked registration form is readable again, but extracted text labels all fee categories FULL, so actual availability remains unresolved. Previous facts, submissionState and checkedAt retained."
     },
     {
       "id": "aigb-2027",
@@ -6204,7 +6204,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-11-22",
+      "checkedAt": "2026-12-26",
       "verification": "official",
       "notes": "The organizer invites 250–350-word abstracts for technical talks, posters or either. The deadline time and timezone are not published. Main sessions support online attendance; the in-person venue is the Joe C. Thompson Conference Center at UT Austin."
     },
@@ -6350,7 +6350,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-26",
       "verification": "needs-review",
       "notes": "Residential, selection-based CSHL course with strong laboratory and data-analysis components. The application requires a personal statement and recommendation letter; an optional financial-aid request is submitted with the application. The organizer does not publish a cutoff time or timezone. The page also displays a generic past-event banner despite its future 2027 dates; explicit dates retained, registration availability needs confirmation."
     },
@@ -6957,7 +6957,8 @@
       "notes": "Separate 2.5-day hackathon following AI x BIO. Free for conference participants. Only an expression-of-interest route is announced; applications will open later. No application deadline or abstract requirement is published.",
       "sources": [
         "https://coursesandconferences.wellcomeconnectingscience.org/our-events/conferences/"
-      ]
+      ],
+      "checkError": "2026-12-26: Current AI x BIO conference page no longer exposes the previously recorded hackathon announcement or expression-of-interest details. This does not establish cancellation. Previous verified dates, facts and checkedAt retained pending a dedicated organizer announcement."
     },
     {
       "id": "ai4dph-2027",
@@ -7548,62 +7549,50 @@
   },
   "researchNotes": "Official organizer sources were rechecked for imminent AI × biology, medical-imaging, genomics, proteomics, RNA/structural-biology and advanced-training deadlines. MIDL extended its full-paper deadline from 4 to 11 December 2026 while retaining the mandatory 30 November abstract-registration gate. The Wellcome Sanger Fungal Pathogen Genomics virtual course was added with its confirmed 7–11 June 2027 dates and 5 April application deadline. EMBL-EBI corrected From Sequences to Structures from 10 to 9 June 2027; its registration-status conflict is documented without guessing. Other near-term deadlines remained unchanged. MICCAI, RECOMB-CCB and MLBio checks failed again, so prior facts and checkedAt values were preserved. Indexed X/public-web discovery produced no additional independently verifiable event facts, and archived broad-AI entries were not reintroduced.\n\nUser-requested scope expansion (26 November 2026): retain ICML, NeurIPS, ICLR, UAI, AISTATS, COLT, JMLR, TMLR, ACL, EMNLP, CVPR, AAAI and KDD. This supersedes the earlier archive exclusion for these names only. Five conference entries were restored and two journal entries added; the six already-tracked series were not duplicated or reverified. Journal records use type Journal, null event dates/geo, no dated deadlines, and explanatory notes. The existing UI does not yet have a Journal type filter or rolling-submission status; generic awaiting-date text does not imply that a journal deadline is pending.\n\n27 November review: BICOB 2027 added (30 November full-paper deadline, cutoff unverified). Sanger Fungal Pathogen Genomics timezone corrected to the explicitly published GMT. Near-term MIDL, PSB, IPMI, ICCABS, EMBL and Keystone dates were reconfirmed. MICCAI failed and AIinRT was only partially accessible; prior verified facts preserved. This was a partial catalog review; recent explicit user scope overrides and journal entries were retained.\n\n28 November review: added the missing GLBIO proceedings-paper route (7 January 2027, 23:59 AoE); corrected ISBI workshop timezone to USA Eastern Time per the current host page; updated EMBL-EBI From sequences to structures to 10 June after both organizer pages agreed; verified the EMBL transcriptome/proteome course cutoff from its on-site FAQ. No new events added. MICCAI and RECOMB-CCB checks failed. Scope overrides, tiers, lineage and unrelated records preserved.\n\n29 November review: added Keystone RNA Regulation: Mechanisms to Medicine (Seoul, 4–7 April 2027; short-talk cutoff 8 December 2026) and Sanger AMR Genomics and Bioinformatics–Asia (21–27 August 2027; application date and host city not announced). OHBM abstract cutoff now verified at 23:59 EST, its Registered Reports snapshot route added, and stale not-open status cleared. EMBL-EBI proteomics application opening updated from 14 to 7 December based on the live page; calendar status conflict retained. Protein Society opening-by-February notice and explicit AI session documented. Near-term deadlines reconfirmed; AIinRT inaccessible and previous facts/checkedAt retained. Partial catalog review; no tiers, lineage, scope overrides or existing coordinates changed.\n\n30 November review: BICOB full-paper deadline extended to 31 December 2026 from 30 November. MLHC announces submission opening 16 April 2027 (not a closing deadline); ASMS cutoff verified as 5 February 2027 at 23:59 PST. CHIL dates no longer labelled tentative; specific venue remains TBA. Sanger fungal course explicitly remains not open. Seventeen existing records reviewed; AIinRT unreadable, previous facts and checkedAt retained. No new events added; indexed X discovery supplied no usable sources. Existing tiers, lineage, scope overrides and map coordinates preserved.",
   "lastRun": {
-    "reviewedAt": "2026-12-25T00:28:10Z",
+    "reviewedAt": "2026-12-26T00:25:25Z",
     "partial": true,
-    "summary": "Added Cambridge subcellular-proteomics training from its official announcement, with booking details unresolved; refreshed six existing records and confirmed the CSHL 2027 cryo-EM application form is accessible. Two targeted ISCB calendar checks failed and retained prior facts and checkedAt; the new Cambridge detail-page check was also incomplete.",
-    "reviewedExistingCount": 6,
+    "summary": "Refreshed five existing records without material date changes. Three partial checks preserved previous facts and checkedAt: Sanger AI x BIO availability, its separate hackathon announcement, and EBI proteomics assistance. No new event added.",
+    "reviewedExistingCount": 5,
     "reviewedIds": [
-      "cshl-course-cryoem-2027",
-      "ebi-rnastructurome-2027",
-      "embl-quant-proteomics-2027",
-      "sanger-long-read-2027",
-      "cshl-probgen",
-      "cshl-network"
+      "ebi-sc-2027",
+      "ebi-metabolomics-2027",
+      "embl-multicellular-modelling-2027",
+      "cshl-course-proteomics-2027",
+      "aigb-2027"
     ],
     "changedIds": [
-      "ismb-eccb-2027",
-      "glbio-2027",
-      "cshl-probgen",
-      "cshl-network",
-      "embl-quant-proteomics-2027",
-      "cshl-course-cryoem-2027",
-      "sanger-long-read-2027",
-      "ebi-rnastructurome-2027",
-      "cambridge-subcell-proteomics-2027"
+      "ebi-sc-2027",
+      "ebi-metabolomics-2027",
+      "embl-multicellular-modelling-2027",
+      "cshl-course-proteomics-2027",
+      "sanger-aixbio-2027",
+      "sanger-ai-bioscience-hackathon-2027",
+      "ebi-proteomics-2027",
+      "aigb-2027"
     ],
-    "materiallyChangedIds": [
-      "cshl-course-cryoem-2027",
-      "cshl-probgen",
-      "cshl-network"
-    ],
-    "addedCount": 1,
-    "addedIds": [
-      "cambridge-subcell-proteomics-2027"
-    ],
+    "materiallyChangedIds": [],
+    "addedCount": 0,
+    "addedIds": [],
     "failedRecordCount": 3,
     "failedIds": [
-      "ismb-eccb-2027",
-      "glbio-2027",
-      "cambridge-subcell-proteomics-2027"
+      "sanger-aixbio-2027",
+      "sanger-ai-bioscience-hackathon-2027",
+      "ebi-proteomics-2027"
     ],
     "failedSources": [
-      "https://apps.iscb.org/events/ISMBECCB2027/keydates/fellowships",
-      "https://apps.iscb.org/events/GLBIO2027/keydates/proceedings",
-      "https://apps.iscb.org/events/GLBIO2027/keydates/abstracts",
-      "https://bioinfotraining.bio.cam.ac.uk/news/new-course-2027-subcellular-proteomics-analysis",
-      "https://cambiotraining.github.io/20270427_open_subcellproteomics.html"
+      "https://eventswcs.eventsair.com/ai-x-bio-2027/registration/Site/Register",
+      "https://coursesandconferences.wellcomeconnectingscience.org/event/ai-x-bio-20270607/",
+      "https://www.ebi.ac.uk/training/help-and-support?topic=application-support",
+      "https://www.crick.ac.uk/whats-on/single-cell-genomics-from-bench-to-bioinformatics-0"
     ],
     "partialIds": [
-      "ismb-eccb-2027",
-      "glbio-2027",
-      "cshl-course-cryoem-2027",
-      "embl-quant-proteomics-2027",
-      "cambridge-subcell-proteomics-2027",
-      "cshl-probgen",
-      "cshl-network"
+      "sanger-aixbio-2027",
+      "sanger-ai-bioscience-hackathon-2027",
+      "ebi-proteomics-2027",
+      "cshl-course-proteomics-2027"
     ],
-    "notReviewedCount": 156,
-    "discoveryNotes": "Rotating partial review covered CSHL, EMBL, EMBL-EBI and Wellcome Sanger training, plus Cambridge proteomics discovery. No usable indexed X result. New Cambridge dates derive from the official announcement's 18 December extract and event-list corroboration, not from its unavailable booking page. CSHL's stale past-event banner and EMBL's 2026 accommodation-year typo remain flagged. Requested one-off updates already exist and were not duplicated; unreviewed records, editorial tiers, geographic metadata and archive exclusions preserved.",
+    "notReviewedCount": 157,
+    "discoveryNotes": "Rotating review and discovery covered CSHL, EMBL, EMBL-EBI, Sanger and related training. No usable indexed X discovery. Crick single-cell course appeared in official indexed results but its direct page was inaccessible; deferred addition pending verification. Introductory VIB MS training was not added during this advanced-training-focused pass. Requested one-off notes are already captured and were not duplicated. No broad archived AI entries restored. CSHL proteomics retains its stale-banner warning.",
     "highRelevanceWithin14Days": [
       {
         "eventId": "acl-2027",
@@ -7645,7 +7634,7 @@
         "date": "2027-01-08",
         "zone": null,
         "time": null,
-        "verifiedThisRun": true
+        "verifiedThisRun": false
       },
       {
         "eventId": "cshl-network",
@@ -7653,7 +7642,7 @@
         "date": "2027-01-08",
         "zone": null,
         "time": null,
-        "verifiedThisRun": true
+        "verifiedThisRun": false
       },
       {
         "eventId": "bps-2027",
@@ -7676,6 +7665,14 @@
         "eventId": "cshl-course-cryoem-2027",
         "label": "Course application",
         "date": "2027-01-08",
+        "zone": null,
+        "time": null,
+        "verifiedThisRun": false
+      },
+      {
+        "eventId": "aigb-2027",
+        "label": "Technical talk / poster abstract",
+        "date": "2027-01-09",
         "zone": null,
         "time": null,
         "verifiedThisRun": true
