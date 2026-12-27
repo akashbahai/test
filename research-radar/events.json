@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T00:25:25Z",
+  "updatedAt": "2026-12-27T00:56:22Z",
   "coverage": "Curated AI × biology, structural bioinformatics, genomics/proteomics and medical-imaging venues, plus advanced training. Major ML/CV/NLP conferences are included only with a specific biomedical research route. Future editions and workshop discovery entries are labelled; not an exhaustive worldwide directory. Explicit user additions on 26 November 2026 also include UAI, AISTATS, COLT, AAAI, KDD, JMLR and TMLR; their relevance remains distinct from their field tiers.",
   "timezone": "Asia/Singapore",
   "updatePolicy": {
@@ -1503,7 +1503,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-27",
       "verification": "needs-review",
       "sources": [
         "https://meetings.cshl.edu/courses"
@@ -1703,7 +1703,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "verification": "official",
       "format": "Online",
       "tier": "Training",
@@ -2050,7 +2050,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2026-12-27",
       "verification": "official",
       "notes": "Selected-entry course; a motivation letter is required. Applications close 17 January 2027 at 23:59 Europe/Berlin, as specified by the organizer's on-site participant FAQ. In-person dates remain 25–30 April; the programme also includes a pre-course Zoom onboarding session on 19 April (exact time TBC).",
       "tier": "Training",
@@ -2422,7 +2422,7 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-27",
       "verification": "official",
       "notes": "The regular oral/poster route closed after its previously verified 22 November 2026 final cutoff. The organizer now publishes a separate late-poster route, with a Submit a Poster link, until 10 January 2027 at 23:59 Melbourne time (AEDT; 12:59 UTC / 20:59 Singapore time). This is not an extension for oral abstracts or awards. Congress dates remain 15–17 February 2027. The now-closed early-bird registration had its recorded cutoff on 13 December 2026 (Melbourne date; no cutoff hour published). Non-member full registration is A$890 early bird versus A$1,115 regular, inclusive of GST. This is an administrative registration cutoff, not an abstract deadline."
     },
@@ -6914,7 +6914,8 @@
       "checkedAt": "2026-12-15",
       "verification": "official",
       "submissionState": "not-open",
-      "notes": "Applications will open soon; no dated application cutoff published. Eligibility: participants based in Asia engaged in or starting AMR research/practice. A sponsor recommendation is required. Training includes Nanopore sequencing and intensive computational analysis. Organizer specifies Philippine Genome Center and country, not the host city; no map pin inferred. Free attendance and merit-based bursaries are advertised."
+      "notes": "Applications will open soon; no dated application cutoff published. Eligibility: participants based in Asia engaged in or starting AMR research/practice. A sponsor recommendation is required. Training includes Nanopore sequencing and intensive computational analysis. Organizer specifies Philippine Genome Center and country, not the host city; no map pin inferred. Free attendance and merit-based bursaries are advertised.",
+      "checkError": "2026-12-27: Initial organizer-page retrieval reconfirmed 21–27 August 2027 and Philippine Genome Center, Philippines, but application-detail retrieval and a subsequent page retry failed. Previous facts, application state and checkedAt retained; no host city inferred."
     },
     {
       "id": "sanger-ai-bioscience-hackathon-2027",
@@ -7535,6 +7536,44 @@
       "verification": "needs-review",
       "notes": "Cambridge's 17 December announcement confirms a two-day online course on 27–28 April 2027. Training covers mass-spectrometry correlation profiling, R/Bioconductor analysis and machine-learning approaches to protein localisation. The organizer event list offers Register interest; open booking, fees and a registration cutoff are not confirmed. Announcement and event-list extracts were acquired on 18 and 14 December respectively; the linked course-detail page currently returns 404.",
       "checkError": "2026-12-25: Direct announcement retrieval failed; organizer announcement was available via a dated indexed extract. Linked course-detail page was inaccessible via web search and returned 404 through the alternate reader; booking terms remain unverified."
+    },
+    {
+      "id": "ssr-asm-2027",
+      "name": "SSR · 10th Annual Scientific Meeting 2027",
+      "fullName": "Singapore Society of Radiographers 10th Annual Scientific Meeting",
+      "type": "Conference",
+      "topics": [
+        "Imaging",
+        "Biomedical AI"
+      ],
+      "fit": "Relevant",
+      "relevance": "Local diagnostic-imaging research, audit and quality improvement; clinical radiography relevance rather than a core AI-methods venue.",
+      "location": "Singapore · online orals; PSB Academy Health & Life Sciences Campus",
+      "country": "Singapore",
+      "geo": {
+        "lat": 1.29,
+        "lon": 103.85,
+        "label": "Singapore",
+        "precision": "city"
+      },
+      "tier": "T3",
+      "tierField": "Clinical medical imaging & radiography",
+      "tierReason": "Editorial assessment: a local professional scientific meeting, not an international medical-imaging methods flagship.",
+      "start": "2027-04-02",
+      "end": "2027-04-03",
+      "source": "https://ssr.org.sg/ASM27",
+      "deadlines": [
+        {
+          "label": "Diagnostic Radiography oral / poster abstract",
+          "date": "2027-01-29",
+          "zone": null,
+          "time": null
+        }
+      ],
+      "checkedAt": "2026-12-27",
+      "verification": "needs-review",
+      "notes": "Abstracts are advertised open and free to submit: research, audit or quality improvement, up to 300 words. Online oral presentations are 2 April; the main programme and posters are 3 April at PSB Academy Health & Life Sciences Campus. Decisions are due 19 February. Each accepted oral abstract's presenting author receives complimentary registration. Poster-presenter pricing and eligibility outside radiography remain unverified. The cutoff hour is deferred to the inaccessible submission form; no hour or timezone inferred.",
+      "checkError": "2026-12-27: Organizer page verified; linked abstract form could not be retrieved, leaving exact cutoff and detailed eligibility unverified."
     }
   ],
   "tierPolicy": {
@@ -7549,85 +7588,48 @@
   },
   "researchNotes": "Official organizer sources were rechecked for imminent AI × biology, medical-imaging, genomics, proteomics, RNA/structural-biology and advanced-training deadlines. MIDL extended its full-paper deadline from 4 to 11 December 2026 while retaining the mandatory 30 November abstract-registration gate. The Wellcome Sanger Fungal Pathogen Genomics virtual course was added with its confirmed 7–11 June 2027 dates and 5 April application deadline. EMBL-EBI corrected From Sequences to Structures from 10 to 9 June 2027; its registration-status conflict is documented without guessing. Other near-term deadlines remained unchanged. MICCAI, RECOMB-CCB and MLBio checks failed again, so prior facts and checkedAt values were preserved. Indexed X/public-web discovery produced no additional independently verifiable event facts, and archived broad-AI entries were not reintroduced.\n\nUser-requested scope expansion (26 November 2026): retain ICML, NeurIPS, ICLR, UAI, AISTATS, COLT, JMLR, TMLR, ACL, EMNLP, CVPR, AAAI and KDD. This supersedes the earlier archive exclusion for these names only. Five conference entries were restored and two journal entries added; the six already-tracked series were not duplicated or reverified. Journal records use type Journal, null event dates/geo, no dated deadlines, and explanatory notes. The existing UI does not yet have a Journal type filter or rolling-submission status; generic awaiting-date text does not imply that a journal deadline is pending.\n\n27 November review: BICOB 2027 added (30 November full-paper deadline, cutoff unverified). Sanger Fungal Pathogen Genomics timezone corrected to the explicitly published GMT. Near-term MIDL, PSB, IPMI, ICCABS, EMBL and Keystone dates were reconfirmed. MICCAI failed and AIinRT was only partially accessible; prior verified facts preserved. This was a partial catalog review; recent explicit user scope overrides and journal entries were retained.\n\n28 November review: added the missing GLBIO proceedings-paper route (7 January 2027, 23:59 AoE); corrected ISBI workshop timezone to USA Eastern Time per the current host page; updated EMBL-EBI From sequences to structures to 10 June after both organizer pages agreed; verified the EMBL transcriptome/proteome course cutoff from its on-site FAQ. No new events added. MICCAI and RECOMB-CCB checks failed. Scope overrides, tiers, lineage and unrelated records preserved.\n\n29 November review: added Keystone RNA Regulation: Mechanisms to Medicine (Seoul, 4–7 April 2027; short-talk cutoff 8 December 2026) and Sanger AMR Genomics and Bioinformatics–Asia (21–27 August 2027; application date and host city not announced). OHBM abstract cutoff now verified at 23:59 EST, its Registered Reports snapshot route added, and stale not-open status cleared. EMBL-EBI proteomics application opening updated from 14 to 7 December based on the live page; calendar status conflict retained. Protein Society opening-by-February notice and explicit AI session documented. Near-term deadlines reconfirmed; AIinRT inaccessible and previous facts/checkedAt retained. Partial catalog review; no tiers, lineage, scope overrides or existing coordinates changed.\n\n30 November review: BICOB full-paper deadline extended to 31 December 2026 from 30 November. MLHC announces submission opening 16 April 2027 (not a closing deadline); ASMS cutoff verified as 5 February 2027 at 23:59 PST. CHIL dates no longer labelled tentative; specific venue remains TBA. Sanger fungal course explicitly remains not open. Seventeen existing records reviewed; AIinRT unreadable, previous facts and checkedAt retained. No new events added; indexed X discovery supplied no usable sources. Existing tiers, lineage, scope overrides and map coordinates preserved.",
   "lastRun": {
-    "reviewedAt": "2026-12-26T00:25:25Z",
+    "reviewedAt": "2026-12-27T00:56:22Z",
     "partial": true,
-    "summary": "Refreshed five existing records without material date changes. Three partial checks preserved previous facts and checkedAt: Sanger AI x BIO availability, its separate hackathon announcement, and EBI proteomics assistance. No new event added.",
-    "reviewedExistingCount": 5,
+    "summary": "Rotating refresh: reconfirmed four existing records without material date changes and added the local SSR medical-imaging meeting. Sanger AMR application details and the new SSR submission form could not be fully retrieved. Sanger facts and checkedAt were preserved; SSR uncertainty is explicit.",
+    "reviewedExistingCount": 4,
     "reviewedIds": [
       "ebi-sc-2027",
-      "ebi-metabolomics-2027",
-      "embl-multicellular-modelling-2027",
-      "cshl-course-proteomics-2027",
-      "aigb-2027"
+      "embl-transcriptome-proteome-2027",
+      "cshl-course-c-qicm",
+      "aohupo-aps-2027"
     ],
     "changedIds": [
+      "cshl-course-c-qicm",
       "ebi-sc-2027",
-      "ebi-metabolomics-2027",
-      "embl-multicellular-modelling-2027",
-      "cshl-course-proteomics-2027",
-      "sanger-aixbio-2027",
-      "sanger-ai-bioscience-hackathon-2027",
-      "ebi-proteomics-2027",
-      "aigb-2027"
+      "embl-transcriptome-proteome-2027",
+      "aohupo-aps-2027",
+      "sanger-amr-genomics-asia-2027",
+      "ssr-asm-2027"
     ],
-    "materiallyChangedIds": [],
-    "addedCount": 0,
-    "addedIds": [],
-    "failedRecordCount": 3,
+    "materiallyChangedIds": [
+      "ssr-asm-2027"
+    ],
+    "addedCount": 1,
+    "addedIds": [
+      "ssr-asm-2027"
+    ],
+    "failedRecordCount": 2,
     "failedIds": [
-      "sanger-aixbio-2027",
-      "sanger-ai-bioscience-hackathon-2027",
-      "ebi-proteomics-2027"
+      "sanger-amr-genomics-asia-2027",
+      "ssr-asm-2027"
     ],
     "failedSources": [
-      "https://eventswcs.eventsair.com/ai-x-bio-2027/registration/Site/Register",
-      "https://coursesandconferences.wellcomeconnectingscience.org/event/ai-x-bio-20270607/",
-      "https://www.ebi.ac.uk/training/help-and-support?topic=application-support",
-      "https://www.crick.ac.uk/whats-on/single-cell-genomics-from-bench-to-bioinformatics-0"
+      "https://coursesandconferences.wellcomeconnectingscience.org/event/antimicrobial-resistance-genomics-and-bioinformatics-asia-20270821/",
+      "https://forms.gle/B7cszHpNAAWj9M526"
     ],
     "partialIds": [
-      "sanger-aixbio-2027",
-      "sanger-ai-bioscience-hackathon-2027",
-      "ebi-proteomics-2027",
-      "cshl-course-proteomics-2027"
+      "sanger-amr-genomics-asia-2027",
+      "ssr-asm-2027",
+      "cshl-course-c-qicm"
     ],
-    "notReviewedCount": 157,
-    "discoveryNotes": "Rotating review and discovery covered CSHL, EMBL, EMBL-EBI, Sanger and related training. No usable indexed X discovery. Crick single-cell course appeared in official indexed results but its direct page was inaccessible; deferred addition pending verification. Introductory VIB MS training was not added during this advanced-training-focused pass. Requested one-off notes are already captured and were not duplicated. No broad archived AI entries restored. CSHL proteomics retains its stale-banner warning.",
+    "notReviewedCount": 160,
+    "discoveryNotes": "Rotating review and discovery covered CSHL, EMBL, EMBL-EBI, Sanger and related training, plus the requested local imaging meeting. SSR was absent from active catalog and archive. No usable indexed X discovery. No broad archived AI entries restored. Previously requested one-off corrections were already captured and were not duplicated. CSHL quantitative imaging retains its stale-banner warning. Other catalog records were not reverified in this batch.",
     "highRelevanceWithin14Days": [
-      {
-        "eventId": "acl-2027",
-        "label": "ARR paper submission",
-        "date": "2027-01-04",
-        "zone": "AoE",
-        "time": "23:59",
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "acl-2027",
-        "label": "Reviewer registration · all authors",
-        "date": "2027-01-06",
-        "zone": "AoE",
-        "time": "23:59",
-        "actionable": false,
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "icml-2027",
-        "label": "Suggested OpenReview account creation",
-        "date": "2026-12-31",
-        "zone": "AoE",
-        "time": null,
-        "actionable": false,
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "glbio-2027",
-        "label": "Proceedings paper",
-        "date": "2027-01-07",
-        "time": "23:59",
-        "zone": "AoE",
-        "verifiedThisRun": false
-      },
       {
         "eventId": "cshl-probgen",
         "label": "Abstract submission",
@@ -7645,29 +7647,20 @@
         "verifiedThisRun": false
       },
       {
-        "eventId": "bps-2027",
-        "label": "Late abstract",
-        "date": "2027-01-05",
-        "zone": null,
-        "time": null,
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "miccai-workshops",
-        "label": "Complete satellite-event proposal · organizer proposal",
-        "date": "2027-01-08",
-        "zone": "America/Los_Angeles",
-        "time": "23:59",
-        "actionable": false,
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "cshl-course-cryoem-2027",
+        "eventId": "ebi-sc-2027",
         "label": "Course application",
-        "date": "2027-01-08",
-        "zone": null,
-        "time": null,
-        "verifiedThisRun": false
+        "date": "2027-01-10",
+        "zone": "Europe/London",
+        "time": "23:59",
+        "verifiedThisRun": true
+      },
+      {
+        "eventId": "aohupo-aps-2027",
+        "label": "Late poster abstract",
+        "date": "2027-01-10",
+        "zone": "Australia/Melbourne",
+        "time": "23:59",
+        "verifiedThisRun": true
       },
       {
         "eventId": "aigb-2027",
@@ -7675,7 +7668,7 @@
         "date": "2027-01-09",
         "zone": null,
         "time": null,
-        "verifiedThisRun": true
+        "verifiedThisRun": false
       },
       {
         "eventId": "computing-life-2027",
@@ -7699,31 +7692,6 @@
         "date": "2026-12-31",
         "time": null,
         "zone": null,
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "ai4dph-2027",
-        "label": "Full paper",
-        "date": "2027-01-06",
-        "time": null,
-        "zone": null,
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "ai4dph-2027",
-        "label": "Extended abstract",
-        "date": "2027-01-06",
-        "time": null,
-        "zone": null,
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "isls14-2027",
-        "label": "Abstract submission for travel-award consideration only",
-        "date": "2026-12-31",
-        "zone": null,
-        "time": null,
-        "actionable": false,
         "verifiedThisRun": false
       }
     ]
