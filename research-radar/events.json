@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T00:16:11Z",
+  "updatedAt": "2026-12-31T00:38:59Z",
   "coverage": "Curated AI × biology, structural bioinformatics, genomics/proteomics and medical-imaging venues, plus advanced training. Major ML/CV/NLP conferences are included only with a specific biomedical research route. Future editions and workshop discovery entries are labelled; not an exhaustive worldwide directory. Explicit user additions on 26 November 2026 also include UAI, AISTATS, COLT, AAAI, KDD, JMLR and TMLR; their relevance remains distinct from their field tiers.",
   "timezone": "Asia/Singapore",
   "updatePolicy": {
@@ -246,7 +246,7 @@
         "label": "Copenhagen",
         "precision": "city"
       },
-      "checkError": "2026-12-25: Fellowship key-date calendar remains inaccessible. This was a targeted retry, not a fresh full-record verification; prior verified facts and checkedAt retained."
+      "checkError": "2026-12-31: Key-dates page is readable, but the embedded proceedings calendar could not be retrieved. Targeted partial check only; previous verified facts and checkedAt retained."
     },
     {
       "id": "isbi-2027",
@@ -453,7 +453,7 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-31",
       "verification": "official",
       "fullName": "International Conference on Machine Learning",
       "notes": "Riocentro confirmed. Full programme: 31 July expo, 1 August tutorials, 2–4 August main conference, 5–6 August workshops. Abstract registration is mandatory before the full paper; both close at 23:59 AoE. The suggested OpenReview account-creation date is administrative, not a paper deadline. City coordinates are approximate, sourced from UNGEGN/IBGE. The updated CFP requires a non-refundable US$20 submission fee, with conditional waivers/discounts based on all authors' institutional countries. Payment or an approved waiver is required by 28 January AoE to avoid desk rejection; this is administrative, not a new submission route. Exact payment cutoff hour is not stated. First-stage rejection notices are scheduled for 23 February and final decisions for 3 May; these are decision dates.",
@@ -6251,9 +6251,9 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-12-29",
-      "verification": "needs-review",
-      "notes": "The organizer's headline explicitly strikes out 20 December and announces an extended abstract deadline of 31 December 2026. The detailed Call for Presentations paragraph still says 20 December; this stale-text inconsistency remains flagged. No cutoff time or timezone is published. Abstracts are up to 400 words; posters are the standard route, with a limited number selected for 15-minute oral presentations. Remote participation is available."
+      "checkedAt": "2026-12-31",
+      "verification": "official",
+      "notes": "The headline and detailed Call for Presentations now both specify the extended abstract deadline of 31 December 2026, resolving the previous stale-text inconsistency. No cutoff time or timezone is published. Abstracts are up to 400 words; posters are the standard route, with a limited number selected for 15-minute oral presentations. Participation is free; advance registration by 15 January is required for onsite attendance and online viewing."
     },
     {
       "id": "iccabs-2027",
@@ -6817,7 +6817,7 @@
           "zone": null
         }
       ],
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-31",
       "verification": "official",
       "abstractNote": "No separate abstract-registration gate published",
       "notes": "The official call explicitly extends the full-paper deadline from 30 November to 31 December 2026. Cutoff time and timezone remain unpublished. Event dates and New Orleans host city are unchanged; no separate abstract-registration gate is announced. The organizer reports a temporary Springer Meteor submission-system outage and offers PDF submission by email to the program chair as an alternative. This is an organizer notice, not an independently verified portal status or a deadline extension."
@@ -7177,7 +7177,7 @@
           "actionable": false
         }
       ],
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2026-12-31",
       "verification": "needs-review",
       "notes": "Workshops are 20 April; main symposium 21–23 April at NUS Centre for Life Sciences. Registration and poster submission are advertised open. Three S$1,500 travel awards include oral slots; abstracts must arrive by 31 December 2026 for award consideration, not as a stated general poster cutoff. Cutoff time, local eligibility, workshop-only fees and prior-publication policy are unverified. Both organizers list Data Analysis; NUS names the other workshop From Omics Research to Clinical Reality, while SLING says Ensuring Quality in Omics. This programme-label discrepancy remains flagged; no funding eligibility is assumed."
     },
@@ -7574,6 +7574,62 @@
       "verification": "needs-review",
       "notes": "Abstracts are advertised open and free to submit: research, audit or quality improvement, up to 300 words. Online oral presentations are 2 April; the main programme and posters are 3 April at PSB Academy Health & Life Sciences Campus. Decisions are due 19 February. Each accepted oral abstract's presenting author receives complimentary registration. Poster-presenter pricing and eligibility outside radiography remain unverified. The cutoff hour is deferred to the inaccessible submission form; no hour or timezone inferred.",
       "checkError": "2026-12-27: Organizer page verified; linked abstract form could not be retrieved, leaving exact cutoff and detailed eligibility unverified."
+    },
+    {
+      "id": "mcbios-2027",
+      "name": "MCBIOS 2027",
+      "type": "Conference",
+      "topics": [
+        "AI & ML",
+        "Bioinformatics",
+        "Genomics",
+        "Biomedical AI",
+        "Drug discovery"
+      ],
+      "fit": "High",
+      "relevance": "The organizer's 2027 theme explicitly focuses on AI in biology and medicine, including disease modelling, computational drug discovery, precision oncology and clinical informatics.",
+      "location": "University of Dallas, Irving, Texas, USA",
+      "country": "United States",
+      "geo": {
+        "lat": 32.86,
+        "lon": -96.97,
+        "label": "Irving",
+        "precision": "city"
+      },
+      "tier": "T3",
+      "tierField": "Bioinformatics & biomedical AI",
+      "tierReason": "Editorial assessment: a regional specialist bioinformatics meeting with explicit biomedical AI scope, not a field flagship.",
+      "start": "2027-03-17",
+      "end": "2027-03-19",
+      "source": "https://2027.mcbios.com/",
+      "sources": [
+        "https://2027.mcbios.com/sessions",
+        "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/2410117"
+      ],
+      "deadlines": [
+        {
+          "label": "Session proposal · organizer route",
+          "date": "2027-01-08",
+          "time": null,
+          "zone": null,
+          "actionable": false
+        },
+        {
+          "label": "Abstract submission",
+          "date": "2027-02-15",
+          "time": null,
+          "zone": null
+        },
+        {
+          "label": "Late-breaking abstract",
+          "date": "2027-02-28",
+          "time": null,
+          "zone": null
+        }
+      ],
+      "checkedAt": "2026-12-31",
+      "verification": "needs-review",
+      "notes": "Session proposals were extended to 8 January; this is not an author abstract deadline. The organizer advertises abstract submission open, while registration opening remains TBD despite listing a 15 January early-registration date. Cutoff hours and timezones are not published. YSEA application date is listed as 30 January, but eligibility and award terms were not verified. Homepage extraction was acquired 27 December; the session-proposal page was acquired 31 December after another retrieval tool failed on the homepage. Approximate city coordinates use the USGS GNIS City of Irving centroid."
     }
   ],
   "tierPolicy": {
@@ -7588,143 +7644,122 @@
   },
   "researchNotes": "Official organizer sources were rechecked for imminent AI × biology, medical-imaging, genomics, proteomics, RNA/structural-biology and advanced-training deadlines. MIDL extended its full-paper deadline from 4 to 11 December 2026 while retaining the mandatory 30 November abstract-registration gate. The Wellcome Sanger Fungal Pathogen Genomics virtual course was added with its confirmed 7–11 June 2027 dates and 5 April application deadline. EMBL-EBI corrected From Sequences to Structures from 10 to 9 June 2027; its registration-status conflict is documented without guessing. Other near-term deadlines remained unchanged. MICCAI, RECOMB-CCB and MLBio checks failed again, so prior facts and checkedAt values were preserved. Indexed X/public-web discovery produced no additional independently verifiable event facts, and archived broad-AI entries were not reintroduced.\n\nUser-requested scope expansion (26 November 2026): retain ICML, NeurIPS, ICLR, UAI, AISTATS, COLT, JMLR, TMLR, ACL, EMNLP, CVPR, AAAI and KDD. This supersedes the earlier archive exclusion for these names only. Five conference entries were restored and two journal entries added; the six already-tracked series were not duplicated or reverified. Journal records use type Journal, null event dates/geo, no dated deadlines, and explanatory notes. The existing UI does not yet have a Journal type filter or rolling-submission status; generic awaiting-date text does not imply that a journal deadline is pending.\n\n27 November review: BICOB 2027 added (30 November full-paper deadline, cutoff unverified). Sanger Fungal Pathogen Genomics timezone corrected to the explicitly published GMT. Near-term MIDL, PSB, IPMI, ICCABS, EMBL and Keystone dates were reconfirmed. MICCAI failed and AIinRT was only partially accessible; prior verified facts preserved. This was a partial catalog review; recent explicit user scope overrides and journal entries were retained.\n\n28 November review: added the missing GLBIO proceedings-paper route (7 January 2027, 23:59 AoE); corrected ISBI workshop timezone to USA Eastern Time per the current host page; updated EMBL-EBI From sequences to structures to 10 June after both organizer pages agreed; verified the EMBL transcriptome/proteome course cutoff from its on-site FAQ. No new events added. MICCAI and RECOMB-CCB checks failed. Scope overrides, tiers, lineage and unrelated records preserved.\n\n29 November review: added Keystone RNA Regulation: Mechanisms to Medicine (Seoul, 4–7 April 2027; short-talk cutoff 8 December 2026) and Sanger AMR Genomics and Bioinformatics–Asia (21–27 August 2027; application date and host city not announced). OHBM abstract cutoff now verified at 23:59 EST, its Registered Reports snapshot route added, and stale not-open status cleared. EMBL-EBI proteomics application opening updated from 14 to 7 December based on the live page; calendar status conflict retained. Protein Society opening-by-February notice and explicit AI session documented. Near-term deadlines reconfirmed; AIinRT inaccessible and previous facts/checkedAt retained. Partial catalog review; no tiers, lineage, scope overrides or existing coordinates changed.\n\n30 November review: BICOB full-paper deadline extended to 31 December 2026 from 30 November. MLHC announces submission opening 16 April 2027 (not a closing deadline); ASMS cutoff verified as 5 February 2027 at 23:59 PST. CHIL dates no longer labelled tentative; specific venue remains TBA. Sanger fungal course explicitly remains not open. Seventeen existing records reviewed; AIinRT unreadable, previous facts and checkedAt retained. No new events added; indexed X discovery supplied no usable sources. Existing tiers, lineage, scope overrides and map coordinates preserved.",
   "lastRun": {
-    "reviewedAt": "2026-12-30T00:16:11Z",
+    "reviewedAt": "2026-12-31T00:38:59Z",
     "partial": true,
-    "summary": "Rechecked four existing records without material deadline changes. AI4DPH CFP is directly readable again. GLBIO organizer announcement reconfirms 7 January proceedings in indexed results, but embedded calendars remain inaccessible; previous facts and checkedAt retained. No event added.",
+    "summary": "Added MCBIOS 2027 from organizer sources; resolved Computing Life's stale abstract-date inconsistency. Four existing records rechecked. ISMB/ECCB proceedings calendar inaccessible; facts and checkedAt retained.",
     "reviewedExistingCount": 4,
     "reviewedIds": [
-      "acl-2027",
-      "bps-2027",
-      "ai4dph-2027",
-      "cshl-course-c-data"
+      "computing-life-2027",
+      "bicob-2027",
+      "isls14-2027",
+      "icml-2027"
     ],
     "changedIds": [
-      "acl-2027",
-      "bps-2027",
-      "ai4dph-2027",
-      "cshl-course-c-data",
-      "glbio-2027"
+      "computing-life-2027",
+      "bicob-2027",
+      "isls14-2027",
+      "icml-2027",
+      "ismb-eccb-2027",
+      "mcbios-2027"
     ],
-    "materiallyChangedIds": [],
-    "addedCount": 0,
-    "addedIds": [],
+    "materiallyChangedIds": [
+      "computing-life-2027"
+    ],
+    "addedCount": 1,
+    "addedIds": [
+      "mcbios-2027"
+    ],
     "failedRecordCount": 1,
     "failedIds": [
-      "glbio-2027"
+      "ismb-eccb-2027"
     ],
     "failedSources": [
-      "https://apps.iscb.org/events/GLBIO2027/keydates/proceedings",
-      "https://apps.iscb.org/events/GLBIO2027/keydates/abstracts",
-      "https://www.iscb.org/about-iscb/society-communications/announcements/december-28-2026-the-glbio-paper-deadline-is-almost-here"
+      "https://apps.iscb.org/events/ISMBECCB2027/keydates/proceedings"
     ],
     "partialIds": [
-      "glbio-2027",
-      "ai4dph-2027",
-      "cshl-course-c-data"
+      "ismb-eccb-2027",
+      "isls14-2027",
+      "mcbios-2027"
     ],
     "notReviewedCount": 161,
-    "discoveryNotes": "Discovery covered CSHL course calendar, EMBL and EMBL-EBI training, Sanger course listings, and indexed X. Indexed X surfaced already-tracked EMBL multicellular modelling, MLBio and GLBIO; no new advanced-training event verified for addition. Beginner GitHub/AI workshop not added. No archived broad-AI entries restored or duplicate one-off changes made. EMBL AI-and-biology cash-flow review is deferred to the first January refresh as requested. Rotating batch only.",
+    "discoveryNotes": "Rotating batch, not a full-catalog verification. Discovery searched CSHL, EMBL/EMBL-EBI and Sanger training calendars and indexed X; X queries returned no usable announcement this run. Bioconductor/Physalia and CompBio Asia surfaced as candidates, but their event pages were not fully assessed for addition. MCBIOS homepage failed in one retrieval tool; alternate extraction supplied organizer content acquired 27 December, with its sessions page acquired 31 December. Existing requested one-off notes were not duplicated. EMBL AI-and-biology cash-flow check remains deferred to January.",
     "highRelevanceWithin14Days": [
       {
-        "eventId": "acl-2027",
-        "label": "ARR paper submission",
-        "date": "2027-01-04",
-        "zone": "AoE",
-        "time": "23:59",
-        "verifiedThisRun": true
-      },
-      {
-        "eventId": "glbio-2027",
+        "eventId": "ismb-eccb-2027",
         "label": "Proceedings paper",
-        "date": "2027-01-07",
+        "date": "2027-01-14",
         "time": "23:59",
         "zone": "AoE",
         "verifiedThisRun": false
       },
       {
+        "eventId": "icml-2027",
+        "label": "Abstract registration",
+        "date": "2027-01-14",
+        "time": "23:59",
+        "zone": "AoE",
+        "verifiedThisRun": true
+      },
+      {
         "eventId": "cshl-probgen",
         "label": "Abstract submission",
         "date": "2027-01-08",
-        "zone": null,
         "time": null,
+        "zone": null,
         "verifiedThisRun": false
       },
       {
         "eventId": "cshl-network",
         "label": "Abstract submission",
         "date": "2027-01-08",
-        "zone": null,
         "time": null,
+        "zone": null,
         "verifiedThisRun": false
       },
       {
         "eventId": "ebi-sc-2027",
         "label": "Course application",
         "date": "2027-01-10",
-        "zone": "Europe/London",
         "time": "23:59",
+        "zone": "Europe/London",
         "verifiedThisRun": false
       },
       {
         "eventId": "aohupo-aps-2027",
         "label": "Late poster abstract",
         "date": "2027-01-10",
-        "zone": "Australia/Melbourne",
         "time": "23:59",
+        "zone": "Australia/Melbourne",
         "verifiedThisRun": false
-      },
-      {
-        "eventId": "bps-2027",
-        "label": "Late abstract",
-        "date": "2027-01-05",
-        "zone": null,
-        "time": null,
-        "verifiedThisRun": true
       },
       {
         "eventId": "aigb-2027",
         "label": "Technical talk / poster abstract",
         "date": "2027-01-09",
-        "zone": null,
         "time": null,
+        "zone": null,
         "verifiedThisRun": false
       },
       {
         "eventId": "computing-life-2027",
         "label": "Presentation abstract",
         "date": "2026-12-31",
-        "zone": null,
         "time": null,
-        "verifiedThisRun": false
+        "zone": null,
+        "verifiedThisRun": true
       },
       {
         "eventId": "iccabs-2027",
         "label": "Poster / highlight talk · main site date; conflicts with CFP",
         "date": "2027-01-04",
-        "zone": "AoE",
         "time": "23:59",
+        "zone": "AoE",
         "verifiedThisRun": false
       },
       {
         "eventId": "bicob-2027",
         "label": "Full paper",
         "date": "2026-12-31",
-        "time": null,
-        "zone": null,
-        "verifiedThisRun": false
-      },
-      {
-        "eventId": "ai4dph-2027",
-        "label": "Full paper",
-        "date": "2027-01-06",
-        "time": null,
-        "zone": null,
-        "verifiedThisRun": true
-      },
-      {
-        "eventId": "ai4dph-2027",
-        "label": "Extended abstract",
-        "date": "2027-01-06",
         "time": null,
         "zone": null,
         "verifiedThisRun": true
