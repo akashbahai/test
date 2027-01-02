@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T00:54:04Z",
+  "updatedAt": "2027-01-02T00:06:56Z",
   "coverage": "Curated AI × biology, structural bioinformatics, genomics/proteomics and medical-imaging venues, plus advanced training. Major ML/CV/NLP conferences are included only with a specific biomedical research route. Future editions and workshop discovery entries are labelled; not an exhaustive worldwide directory. Explicit user additions on 26 November 2026 also include UAI, AISTATS, COLT, AAAI, KDD, JMLR and TMLR; their relevance remains distinct from their field tiers.",
   "timezone": "Asia/Singapore",
   "updatePolicy": {
@@ -5937,21 +5937,24 @@
           "actionable": false
         },
         {
-          "label": "Full paper submission",
+          "label": "Full paper submission · main-site date; conflicts with CFP",
           "date": "2027-01-15",
           "zone": null,
           "time": null
         },
         {
-          "label": "Abstract submission",
+          "label": "Abstract submission · main-site date; conflicts with CFP",
           "date": "2027-01-15",
           "zone": null,
           "time": null
         }
       ],
-      "checkedAt": "2026-11-23",
-      "verification": "official",
-      "notes": "The organizer publishes one shared 15 January cutoff for papers or abstracts; the routes are stored separately but retain the same date. No cutoff time or timezone is published. The page says the deadline may be extended, but no extension is assumed until the organizer posts one."
+      "checkedAt": "2027-01-02",
+      "verification": "needs-review",
+      "notes": "The main organizer site lists 15 January 2027 for papers or abstracts, while its organizer EasyChair CFP metadata lists 14 May 2027 for both abstract registration and submission. The structured dates retain the earlier main-site cutoff; no extension is assumed while these sources conflict. No cutoff time or timezone is published. Full papers (10–15 LNBI pages) and abstract contributions (at least two LNBI pages) are alternative submission routes, not a verified mandatory abstract-registration gate. The main site lists provisional decisions on 9 February.",
+      "sources": [
+        "https://easychair.org/cfp/IWBBIO-2027"
+      ]
     },
     {
       "id": "keystone-computational-biomolecules-2027",
@@ -6204,7 +6207,7 @@
           "time": null
         }
       ],
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "verification": "official",
       "notes": "The organizer invites 250–350-word abstracts for technical talks, posters or either. The deadline time and timezone are not published. Main sessions support online attendance; the in-person venue is the Joe C. Thompson Conference Center at UT Austin."
     },
@@ -6309,7 +6312,7 @@
           "time": "23:59"
         }
       ],
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2027-01-02",
       "verification": "needs-review",
       "notes": "The main site and linked EasyChair CFP now agree: title/abstract registration 11 December and full papers 18 December 2026, both 23:59 AoE; the earlier paper-date conflict is resolved. The abstract-registration gate remains required. A new poster/highlight conflict remains: main site lists 4 January 2027 (decisions 5 January), while EasyChair lists 10 January (decisions 11 January). The structured poster date retains the earlier main-site cutoff; do not rely on the later date without clarification. Congress remains 21–23 February in Philadelphia. Conference workshops are invitation-only, not open author routes."
     },
@@ -7083,7 +7086,7 @@
       ],
       "checkedAt": "2026-12-06",
       "verification": "needs-review",
-      "notes": "YSP applications are open: deadline 15 January 2027, Malaysia date with no stated hour; decisions 15 March. The unranked programme runs 21–23 August at Sunway University, Selangor, separately from the Kuala Lumpur congress. Eligibility includes constituent-society membership, a PhD studentship or researcher/postdoc appointment within ten years of PhD at a higher-education institution in a member country; specified MSc exceptions exist. Previous YSP fellowship recipients from the listed federations are excluded. Submit an abstract, two recommendations and a society membership certificate in one combined PDF. Fellowship benefits: main-congress registration waiver, shared lodging 20–22 August, and full or partial economy return airfare contribution; not complete trip coverage. General abstracts close 31 March 2027 according to the federation; no cutoff time or timezone is published. Final general abstract acceptance requires paid in-person registration by 1 May. Generative-AI-created or AI-assisted abstracts are prohibited. The separate federation Young Scientist Award closes 1 February 2027 at 17:00 AEDT (14:00 Singapore). Guidelines describe a typical US$2,000 award plus congress registration waiver; require constituent-society membership, birth on/after 1 February 1992 and two recommendations. These are separate funding routes; no personal eligibility, combined award or complete trip funding is assumed.",
+      "notes": "YSP applications are open: deadline 15 January 2027, Malaysia date with no stated hour; decisions 15 March. The unranked programme runs 21–23 August at Sunway University, Selangor, separately from the Kuala Lumpur congress. Eligibility includes constituent-society membership, a PhD studentship or researcher/postdoc appointment within ten years of PhD at a higher-education institution in a member country; specified MSc exceptions exist. Previous YSP fellowship recipients from the listed federations are excluded. Submit the application, abstract, two referee letters and current constituent-society membership certification issued by its secretary or responsible officer in one combined PDF directly through the delegate abstract-submission dashboard. No separate nomination step is published; no particular society route or membership approval is assumed. Fellowship benefits: main-congress registration waiver, shared lodging 20–22 August, and full or partial economy return airfare contribution; not complete trip coverage or congress-period lodging. General abstracts close 31 March 2027 according to the federation; no cutoff time or timezone is published. Final general abstract acceptance requires paid in-person registration by 1 May. Generative-AI-created or AI-assisted abstracts are prohibited. The separate federation Young Scientist Award closes 1 February 2027 at 17:00 AEDT (14:00 Singapore). Guidelines describe a typical US$2,000 award plus congress registration waiver; require constituent-society membership, birth on/after 1 February 1992 and two recommendations. These are separate funding routes; no personal eligibility, combined award or complete trip funding is assumed.",
       "checkError": "2026-12-08: Federation event page and award guidelines verified the general deadline and separate award facts; award DOCX application form could not be read. Prior checkedAt retained for this partial check. Earlier general-deadline image gap resolved by federation text."
     },
     {
@@ -7632,6 +7635,42 @@
       "checkedAt": "2026-12-31",
       "verification": "needs-review",
       "notes": "Session proposals were extended to 8 January; this is not an author abstract deadline. The organizer advertises abstract submission open, while registration opening remains TBD despite listing a 15 January early-registration date. Cutoff hours and timezones are not published. YSEA application date is listed as 30 January, but eligibility and award terms were not verified. Homepage extraction was acquired 27 December; the session-proposal page was acquired 31 December after another retrieval tool failed on the homepage. Approximate city coordinates use the USGS GNIS City of Irving centroid."
+    },
+    {
+      "id": "physalia-ms-proteomics-2027",
+      "name": "Physalia · R/Bioconductor for Mass Spectrometry and Proteomics",
+      "type": "Course",
+      "topics": [
+        "Proteomics",
+        "Bioinformatics",
+        "Statistical methods"
+      ],
+      "fit": "High",
+      "relevance": "Hands-on analysis of raw mass-spectrometry, identification and quantitative proteomics data in R/Bioconductor, including exploratory analysis and differential protein abundance.",
+      "location": "Online",
+      "country": "Online",
+      "geo": null,
+      "tier": "Training",
+      "tierField": "Proteomics data-analysis training",
+      "tierReason": "Unranked practical specialist course; conference prestige tiers do not apply.",
+      "start": "2027-01-25",
+      "end": "2027-01-27",
+      "source": "https://www.physalia-courses.org/courses-workshops/course58/",
+      "sources": [
+        "https://training.bioconductor.org/collaborations/physalia/"
+      ],
+      "deadlines": [
+        {
+          "label": "Course registration · cutoff unannounced",
+          "date": null,
+          "zone": null,
+          "time": null,
+          "actionable": false
+        }
+      ],
+      "checkedAt": "2027-01-02",
+      "verification": "official",
+      "notes": "Online on 25–27 January, 14:00–20:00 Berlin each day (21:00–03:00 Singapore, ending the following local day). Listed fee: €380. The organizer displays Register now; live seat availability was not checked and no registration deadline is published. Working R knowledge is required; prior mass-spectrometry experience is desirable but not essential. Instructor: Laurent Gatto. Covers raw-data handling, identification, quantitation and statistical comparison of protein abundance."
     }
   ],
   "tierPolicy": {
@@ -7646,41 +7685,39 @@
   },
   "researchNotes": "Official organizer sources were rechecked for imminent AI × biology, medical-imaging, genomics, proteomics, RNA/structural-biology and advanced-training deadlines. MIDL extended its full-paper deadline from 4 to 11 December 2026 while retaining the mandatory 30 November abstract-registration gate. The Wellcome Sanger Fungal Pathogen Genomics virtual course was added with its confirmed 7–11 June 2027 dates and 5 April application deadline. EMBL-EBI corrected From Sequences to Structures from 10 to 9 June 2027; its registration-status conflict is documented without guessing. Other near-term deadlines remained unchanged. MICCAI, RECOMB-CCB and MLBio checks failed again, so prior facts and checkedAt values were preserved. Indexed X/public-web discovery produced no additional independently verifiable event facts, and archived broad-AI entries were not reintroduced.\n\nUser-requested scope expansion (26 November 2026): retain ICML, NeurIPS, ICLR, UAI, AISTATS, COLT, JMLR, TMLR, ACL, EMNLP, CVPR, AAAI and KDD. This supersedes the earlier archive exclusion for these names only. Five conference entries were restored and two journal entries added; the six already-tracked series were not duplicated or reverified. Journal records use type Journal, null event dates/geo, no dated deadlines, and explanatory notes. The existing UI does not yet have a Journal type filter or rolling-submission status; generic awaiting-date text does not imply that a journal deadline is pending.\n\n27 November review: BICOB 2027 added (30 November full-paper deadline, cutoff unverified). Sanger Fungal Pathogen Genomics timezone corrected to the explicitly published GMT. Near-term MIDL, PSB, IPMI, ICCABS, EMBL and Keystone dates were reconfirmed. MICCAI failed and AIinRT was only partially accessible; prior verified facts preserved. This was a partial catalog review; recent explicit user scope overrides and journal entries were retained.\n\n28 November review: added the missing GLBIO proceedings-paper route (7 January 2027, 23:59 AoE); corrected ISBI workshop timezone to USA Eastern Time per the current host page; updated EMBL-EBI From sequences to structures to 10 June after both organizer pages agreed; verified the EMBL transcriptome/proteome course cutoff from its on-site FAQ. No new events added. MICCAI and RECOMB-CCB checks failed. Scope overrides, tiers, lineage and unrelated records preserved.\n\n29 November review: added Keystone RNA Regulation: Mechanisms to Medicine (Seoul, 4–7 April 2027; short-talk cutoff 8 December 2026) and Sanger AMR Genomics and Bioinformatics–Asia (21–27 August 2027; application date and host city not announced). OHBM abstract cutoff now verified at 23:59 EST, its Registered Reports snapshot route added, and stale not-open status cleared. EMBL-EBI proteomics application opening updated from 14 to 7 December based on the live page; calendar status conflict retained. Protein Society opening-by-February notice and explicit AI session documented. Near-term deadlines reconfirmed; AIinRT inaccessible and previous facts/checkedAt retained. Partial catalog review; no tiers, lineage, scope overrides or existing coordinates changed.\n\n30 November review: BICOB full-paper deadline extended to 31 December 2026 from 30 November. MLHC announces submission opening 16 April 2027 (not a closing deadline); ASMS cutoff verified as 5 February 2027 at 23:59 PST. CHIL dates no longer labelled tentative; specific venue remains TBA. Sanger fungal course explicitly remains not open. Seventeen existing records reviewed; AIinRT unreadable, previous facts and checkedAt retained. No new events added; indexed X discovery supplied no usable sources. Existing tiers, lineage, scope overrides and map coordinates preserved.",
   "lastRun": {
-    "reviewedAt": "2027-01-01T00:54:04Z",
+    "reviewedAt": "2027-01-02T00:06:56Z",
     "partial": true,
-    "summary": "Added verified EMBL AI-and-biology cash-flow terms and Cambridge subcellular-proteomics schedule/fees. Reconfirmed CSHL cryo-EM and EMBL-EBI single-cell application dates. Cambridge booking availability could not be freshly verified; its checkedAt retained.",
+    "summary": "Added the verified online Physalia R/Bioconductor proteomics course. Flagged the new IWBBIO main-site/organizer-CFP deadline conflict without extending structured dates. Clarified FAOBMB YSP direct dashboard submission and officer-issued membership certification. Reconfirmed ICCABS and AIGB deadlines; the ICCABS poster-date conflict persists.",
     "reviewedExistingCount": 3,
     "reviewedIds": [
-      "embl-aibio-2027",
-      "ebi-sc-2027",
-      "cshl-course-cryoem-2027"
+      "iwbbio-2027",
+      "iccabs-2027",
+      "aigb-2027"
     ],
     "changedIds": [
-      "embl-aibio-2027",
-      "ebi-sc-2027",
-      "cshl-course-cryoem-2027",
-      "cambridge-subcell-proteomics-2027"
+      "iwbbio-2027",
+      "aigb-2027",
+      "iccabs-2027",
+      "faobmb-2027",
+      "physalia-ms-proteomics-2027"
     ],
     "materiallyChangedIds": [
-      "embl-aibio-2027",
-      "cambridge-subcell-proteomics-2027"
+      "iwbbio-2027",
+      "faobmb-2027",
+      "physalia-ms-proteomics-2027"
     ],
-    "addedCount": 0,
-    "addedIds": [],
-    "failedRecordCount": 1,
-    "failedIds": [
-      "cambridge-subcell-proteomics-2027"
+    "addedCount": 1,
+    "addedIds": [
+      "physalia-ms-proteomics-2027"
     ],
-    "failedSources": [
-      "https://training.cam.ac.uk/event/6675107"
-    ],
+    "failedRecordCount": 0,
+    "failedIds": [],
+    "failedSources": [],
     "partialIds": [
-      "cambridge-subcell-proteomics-2027",
-      "embl-aibio-2027",
-      "cshl-course-cryoem-2027"
+      "faobmb-2027"
     ],
     "notReviewedCount": 163,
-    "discoveryNotes": "Rotating batch, not a complete catalog verification. Searched CSHL, EMBL/EMBL-EBI and Sanger training plus indexed X; no usable X announcement returned. Existing EMBL multi-omics and advanced image-analysis courses were rediscovered. Hamburg Transcriptomics Winter School surfaced as a candidate but was not fully assessed for addition. No duplicate one-off updates or archived broad-AI entries added. January EMBL cash-flow request captured; HUPO 2027 travel-award categories remain for the published 1 February opening, separate from historical 2026 competitions.",
+    "discoveryNotes": "Rotating batch, not a complete catalog verification. FAOBMB YSP page alone was rechecked; older checkedAt and the prior unreadable award-form warning remain intact. CSHL, EMBL/EMBL-EBI, Sanger and Bioconductor/Physalia discovery found the new proteomics course and already-tracked training. Physalia's non-www URL failed but the canonical www page was directly readable; no unresolved new record-source failure. Hamburg Transcriptomics Winter School was not added because its introductory emphasis is below the advanced-training priority. Indexed X returned no usable announcement. Existing one-off notes were checked for prior capture and were not reannounced. HUPO travel-award categories await the published 1 February opening; 2026 categories are not treated as current. Existing metadata, editorial tiers, lineage, coordinates and broad-venue scope overrides preserved; no archived entry restored.",
     "highRelevanceWithin14Days": [
       {
         "eventId": "ismb-eccb-2027",
@@ -7720,7 +7757,7 @@
         "date": "2027-01-10",
         "time": "23:59",
         "zone": "Europe/London",
-        "verifiedThisRun": true
+        "verifiedThisRun": false
       },
       {
         "eventId": "aohupo-aps-2027",
@@ -7729,14 +7766,6 @@
         "time": "23:59",
         "zone": "Australia/Melbourne",
         "verifiedThisRun": false
-      },
-      {
-        "eventId": "cshl-course-cryoem-2027",
-        "label": "Course application",
-        "date": "2027-01-08",
-        "time": null,
-        "zone": null,
-        "verifiedThisRun": true
       },
       {
         "eventId": "ipcai-2027",
@@ -7752,7 +7781,7 @@
         "date": "2027-01-09",
         "time": null,
         "zone": null,
-        "verifiedThisRun": false
+        "verifiedThisRun": true
       },
       {
         "eventId": "iccabs-2027",
@@ -7760,7 +7789,7 @@
         "date": "2027-01-04",
         "time": "23:59",
         "zone": "AoE",
-        "verifiedThisRun": false
+        "verifiedThisRun": true
       }
     ]
   },
